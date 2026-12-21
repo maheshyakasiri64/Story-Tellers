@@ -1,0 +1,1343 @@
+{
+  "234e6bb2eedc14f9137ebb28": {
+    "report": {
+      "contradictions": []
+    },
+    "raw_output": "{\n  \"contradictions\": []\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "771ab9a57dcdbef44c47f7a4": {
+    "report": {
+      "contradictions": [
+        {
+          "type": "object",
+          "severity": "high",
+          "scenes_involved": [
+            "E01_S06",
+            "E07_S02"
+          ],
+          "explanation": "Raghav's silver watch is explicitly buried with him in E01_S06, but in E07_S02, Arjun is wearing the exact same silver watch with the cracked glass and engraved initials 'R.R.' around his wrist.",
+          "evidence": [
+            "Arjun kneels by the rosewood coffin... unclasps Raghav's beloved silver watch... and gently places the silver watch inside the coffin beside his father's folded hands. The undertakers lower the lid and nail it shut.",
+            "Arjun waits for the district bus clerk's phone call. He pushes back his rolled shirt sleeve, nervously glancing down at his father's silver watch with the cracked glass and engraved initials 'R.R.' strapped tightly around his left wrist."
+          ],
+          "suggested_fix": "Change E01_S06 so that Arjun keeps the silver watch instead of burying it, or remove the watch from Arjun's wrist in E07_S02.",
+          "confidence": 1.0
+        }
+      ]
+    },
+    "raw_output": "{\n  \"contradictions\": [\n    {\n      \"type\": \"object\",\n      \"severity\": \"high\",\n      \"scenes_involved\": [\n        \"E01_S06\",\n        \"E07_S02\"\n      ],\n      \"explanation\": \"Raghav's silver watch is explicitly buried with him in E01_S06, but in E07_S02, Arjun is wearing the exact same silver watch with the cracked glass and engraved initials 'R.R.' around his wrist.\",\n      \"evidence\": [\n        \"Arjun kneels by the rosewood coffin... unclasps Raghav's beloved silver watch... and gently places the silver watch inside the coffin beside his father's folded hands. The undertakers lower the lid and nail it shut.\",\n        \"Arjun waits for the district bus clerk's phone call. He pushes back his rolled shirt sleeve, nervously glancing down at his father's silver watch with the cracked glass and engraved initials 'R.R.' strapped tightly around his left wrist.\"\n      ],\n      \"suggested_fix\": \"Change E01_S06 so that Arjun keeps the silver watch instead of burying it, or remove the watch from Arjun's wrist in E07_S02.\",\n      \"confidence\": 1.0\n    }\n  ]\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "077b2f52f315a1a98f2a3de4": {
+    "report": {
+      "contradictions": [
+        {
+          "type": "object",
+          "severity": "high",
+          "scenes_involved": [
+            "E08_S05",
+            "E09_S01"
+          ],
+          "explanation": "The family's blue Ambassador car is explicitly stated and described as completely destroyed by fire, reduced to charred metal and ash, in Episode 8. However, in the very next episode (Episode 9), Arjun is driving the exact same blue Ambassador car with a freshly washed hood and intact glass windows.",
+          "evidence": [
+            "By the time neighbors douse the embers, the blue Ambassador is completely destroyed—reduced to a blackened, melted skeleton of twisted steel and ash.",
+            "Morning sunshine glints sharply across the freshly washed hood of the family's blue Ambassador car as Arjun steers smoothly down the highway..."
+          ],
+          "suggested_fix": "Rewrite E09_S01 so that Arjun and Suresh travel to the courthouse by bus or in a different vehicle, maintaining the consequence of the car's destruction in E08_S05.",
+          "confidence": 1.0
+        }
+      ]
+    },
+    "raw_output": "{\n  \"contradictions\": [\n    {\n      \"type\": \"object\",\n      \"severity\": \"high\",\n      \"scenes_involved\": [\n        \"E08_S05\",\n        \"E09_S01\"\n      ],\n      \"explanation\": \"The family's blue Ambassador car is explicitly stated and described as completely destroyed by fire, reduced to charred metal and ash, in Episode 8. However, in the very next episode (Episode 9), Arjun is driving the exact same blue Ambassador car with a freshly washed hood and intact glass windows.\",\n      \"evidence\": [\n        \"By the time neighbors douse the embers, the blue Ambassador is completely destroyed—reduced to a blackened, melted skeleton of twisted steel and ash.\",\n        \"Morning sunshine glints sharply across the freshly washed hood of the family's blue Ambassador car as Arjun steers smoothly down the highway...\"\n      ],\n      \"suggested_fix\": \"Rewrite E09_S01 so that Arjun and Suresh travel to the courthouse by bus or in a different vehicle, maintaining the consequence of the car's destruction in E08_S05.\",\n      \"confidence\": 1.0\n    }\n  ]\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "2e2739b575a3de9f339415e3": {
+    "report": {
+      "contradictions": [
+        {
+          "type": "character_knowledge",
+          "severity": "high",
+          "scenes_involved": [
+            "E03_S03",
+            "E08_S01"
+          ],
+          "explanation": "Kamala is explicitly established in E03_S03 as being completely blind for five years ('Completely blind since the cataracts stole her sight five years ago'). However, in E08_S01, Kamala is described as reading a physical newspaper, squinting over the printed columns, spotting a small print headline straight away, and Meera even praises her 'Good eye'.",
+          "evidence": [
+            "Scene E03_S03: 'Completely blind since the cataracts stole her sight five years ago, she keeps her pale eyes turned calmly toward the ceiling'",
+            "Scene E08_S01: 'She raises the broadsheet closer to her face, squinting carefully over the black printed columns... KAMALA: 'The small print mentions a land auction scheduled for Friday. I spotted it straight away.' ... MEERA: 'Good eye, Grandmother.'"
+          ],
+          "suggested_fix": "Rewrite E08_S01 so that Kamala asks Meera to read the newspaper to her, consistent with her blindness, or remove the detail about her visually inspecting the broadsheet.",
+          "confidence": 1.0
+        }
+      ]
+    },
+    "raw_output": "{\n  \"contradictions\": [\n    {\n      \"type\": \"character_knowledge\",\n      \"severity\": \"high\",\n      \"scenes_involved\": [\"E03_S03\", \"E08_S01\"],\n      \"explanation\": \"Kamala is explicitly established in E03_S03 as being completely blind for five years ('Completely blind since the cataracts stole her sight five years ago'). However, in E08_S01, Kamala is described as reading a physical newspaper, squinting over the printed columns, spotting a small print headline straight away, and Meera even praises her 'Good eye'.\",\n      \"evidence\": [\n        \"Scene E03_S03: 'Completely blind since the cataracts stole her sight five years ago, she keeps her pale eyes turned calmly toward the ceiling'\",\n        \"Scene E08_S01: 'She raises the broadsheet closer to her face, squinting carefully over the black printed columns... KAMALA: 'The small print mentions a land auction scheduled for Friday. I spotted it straight away.' ... MEERA: 'Good eye, Grandmother.'\"\n      ],\n      \"suggested_fix\": \"Rewrite E08_S01 so that Kamala asks Meera to read the newspaper to her, consistent with her blindness, or remove the detail about her visually inspecting the broadsheet.\",\n      \"confidence\": 1.0\n    }\n  ]\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "6eda972a7f205d7e4ad7016e": {
+    "report": {
+      "contradictions": []
+    },
+    "raw_output": "{\n  \"contradictions\": []\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "7982fb425dae83a01a938e00": {
+    "report": {
+      "contradictions": []
+    },
+    "raw_output": "{\n  \"contradictions\": []\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "22a6dd1b30b347e0faab6676": {
+    "report": {
+      "contradictions": [
+        {
+          "type": "object",
+          "severity": "high",
+          "scenes_involved": [
+            "E01_S06",
+            "E07_S02"
+          ],
+          "explanation": "In Episode 1 Scene 6, Arjun explicitly removes Raghav's beloved silver watch with the cracked glass and 'R.R.' initials from his pocket and places it inside the rosewood coffin before it is lowered into the grave and buried under earth. However, in Episode 7 Scene 2, Arjun is wearing that exact same silver watch with the cracked glass and 'R.R.' initials on his wrist, and both he and Meera refer to it as belonging to his dad without any explanation of how it was recovered from the grave.",
+          "evidence": [
+            "E01_S06: 'Arjun... unclasps Raghav's beloved silver watch with the cracked glass and engraved initials 'R.R.' from his pocket. Gently, he places the silver watch inside the coffin beside his father's folded hands... undertakers lower the lid and nail it shut.'",
+            "E07_S02: 'He pushes back his rolled shirt sleeve, nervously glancing down at his father's silver watch with the cracked glass and engraved initials 'R.R.' strapped tightly around his left wrist.'"
+          ],
+          "suggested_fix": "Modify Episode 1 so that Arjun keeps the watch instead of burying it, or add an earlier scene or line of dialogue in Episode 7 explaining that Arjun retrieved the watch before sealing the coffin.",
+          "confidence": 1.0
+        }
+      ]
+    },
+    "raw_output": "{\n  \"contradictions\": [\n    {\n      \"type\": \"object\",\n      \"severity\": \"high\",\n      \"scenes_involved\": [\n        \"E01_S06\",\n        \"E07_S02\"\n      ],\n      \"explanation\": \"In Episode 1 Scene 6, Arjun explicitly removes Raghav's beloved silver watch with the cracked glass and 'R.R.' initials from his pocket and places it inside the rosewood coffin before it is lowered into the grave and buried under earth. However, in Episode 7 Scene 2, Arjun is wearing that exact same silver watch with the cracked glass and 'R.R.' initials on his wrist, and both he and Meera refer to it as belonging to his dad without any explanation of how it was recovered from the grave.\",\n      \"evidence\": [\n        \"E01_S06: 'Arjun... unclasps Raghav's beloved silver watch with the cracked glass and engraved initials 'R.R.' from his pocket. Gently, he places the silver watch inside the coffin beside his father's folded hands... undertakers lower the lid and nail it shut.'\",\n        \"E07_S02: 'He pushes back his rolled shirt sleeve, nervously glancing down at his father's silver watch with the cracked glass and engraved initials 'R.R.' strapped tightly around his left wrist.'\"\n      ],\n      \"suggested_fix\": \"Modify Episode 1 so that Arjun keeps the watch instead of burying it, or add an earlier scene or line of dialogue in Episode 7 explaining that Arjun retrieved the watch before sealing the coffin.\",\n      \"confidence\": 1.0\n    }\n  ]\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "6eed7c2a72b867f7e2339ccf": {
+    "report": {
+      "contradictions": [
+        {
+          "type": "object",
+          "severity": "high",
+          "scenes_involved": [
+            "E08_S05",
+            "E09_S01"
+          ],
+          "explanation": "The family's blue Ambassador car is completely destroyed and reduced to a blackened skeleton of melted steel and ash in E08_S05, yet in the very next episode (E09_S01), Arjun is driving the same blue Ambassador with a freshly washed hood and intact glass windows.",
+          "evidence": [
+            "By the time neighbors douse the embers, the blue Ambassador is completely destroyed—reduced to a blackened, melted skeleton of twisted steel and ash.",
+            "Morning sunshine glints sharply across the freshly washed hood of the family's blue Ambassador car as Arjun steers smoothly down the highway..."
+          ],
+          "suggested_fix": "Rewrite E09_S01 to have Arjun and Suresh taking a different vehicle, such as a bus or a borrowed car, or remove the destruction scene in E08_S05.",
+          "confidence": 1.0
+        }
+      ]
+    },
+    "raw_output": "{\n  \"contradictions\": [\n    {\n      \"type\": \"object\",\n      \"severity\": \"high\",\n      \"scenes_involved\": [\"E08_S05\", \"E09_S01\"],\n      \"explanation\": \"The family's blue Ambassador car is completely destroyed and reduced to a blackened skeleton of melted steel and ash in E08_S05, yet in the very next episode (E09_S01), Arjun is driving the same blue Ambassador with a freshly washed hood and intact glass windows.\",\n      \"evidence\": [\n        \"By the time neighbors douse the embers, the blue Ambassador is completely destroyed—reduced to a blackened, melted skeleton of twisted steel and ash.\",\n        \"Morning sunshine glints sharply across the freshly washed hood of the family's blue Ambassador car as Arjun steers smoothly down the highway...\"\n      ],\n      \"suggested_fix\": \"Rewrite E09_S01 to have Arjun and Suresh taking a different vehicle, such as a bus or a borrowed car, or remove the destruction scene in E08_S05.\",\n      \"confidence\": 1.0\n    }\n  ]\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "47ccba8cc2974439be15a9ad": {
+    "report": {
+      "contradictions": []
+    },
+    "raw_output": "{\"contradictions\": []}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "81f5e7328e08db33be411be9": {
+    "report": {
+      "contradictions": [
+        {
+          "type": "dialogue",
+          "severity": "medium",
+          "scenes_involved": [
+            "E04_S02",
+            "E07_S04"
+          ],
+          "explanation": "Rohan explicitly states in E04_S02 that he has never left Nandipuram, not even for a weekend trip, college, or visiting cousins, claiming the town is the only world he has ever known. However, in E07_S04, he casually references having a hostel, roommates, and a lock issue 'back during my college days in Pune'.",
+          "evidence": [
+            "ROHAN: 'Not for a single day. I have never left Nandipuram—not even for a weekend trip.' (E04_S02)",
+            "ROHAN: '...reminds me of a hostel theft back during my college days in Pune.' (E07_S04)"
+          ],
+          "suggested_fix": "Revise Rohan's dialogue in E04_S02 or E07_S04 to maintain consistency regarding whether he attended college outside of Nandipuram.",
+          "confidence": 0.98
+        }
+      ]
+    },
+    "raw_output": "{\n  \"contradictions\": [\n    {\n      \"type\": \"dialogue\",\n      \"severity\": \"medium\",\n      \"scenes_involved\": [\n        \"E04_S02\",\n        \"E07_S04\"\n      ],\n      \"explanation\": \"Rohan explicitly states in E04_S02 that he has never left Nandipuram, not even for a weekend trip, college, or visiting cousins, claiming the town is the only world he has ever known. However, in E07_S04, he casually references having a hostel, roommates, and a lock issue 'back during my college days in Pune'.\",\n      \"evidence\": [\n        \"ROHAN: 'Not for a single day. I have never left Nandipuram—not even for a weekend trip.' (E04_S02)\",\n        \"ROHAN: '...reminds me of a hostel theft back during my college days in Pune.' (E07_S04)\"\n      ],\n      \"suggested_fix\": \"Revise Rohan's dialogue in E04_S02 or E07_S04 to maintain consistency regarding whether he attended college outside of Nandipuram.\",\n      \"confidence\": 0.98\n    }\n  ]\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "651d44cbaef7eba77a082eb6": {
+    "report": {
+      "contradictions": [
+        {
+          "type": "character_knowledge",
+          "severity": "high",
+          "scenes_involved": [
+            "E02_S04",
+            "E05_S03"
+          ],
+          "explanation": "Inspector Vikram explicitly claims in Episode 2 that he has never heard of Dev Malhotra and has never met him in his life. However, Episode 5 reveals via dialogue and interaction that Vikram and Dev have known each other intimately as long-time companions for over a decade ('Remember ten years ago when we sat at this exact booth...'). This is a direct contradiction regarding their prior acquaintance.",
+          "evidence": [
+            "VIKRAM (E02_S04): 'Never heard his name before last week, son. I have never met Dev Malhotra in my life.'",
+            "VIKRAM & DEV (E05_S03): 'How could I forget, old friend? You bought me my first silver pen that very evening.'"
+          ],
+          "suggested_fix": "Change Vikram's dialogue in Episode 2 so he acknowledges knowing Dev vaguely or pretends to be unfamiliar with him as part of a cover-up, while ensuring the scene context makes it a deliberate lie rather than a script continuity error.",
+          "confidence": 0.99
+        }
+      ]
+    },
+    "raw_output": "{\n  \"contradictions\": [\n    {\n      \"type\": \"character_knowledge\",\n      \"severity\": \"high\",\n      \"scenes_involved\": [\"E02_S04\", \"E05_S03\"],\n      \"explanation\": \"Inspector Vikram explicitly claims in Episode 2 that he has never heard of Dev Malhotra and has never met him in his life. However, Episode 5 reveals via dialogue and interaction that Vikram and Dev have known each other intimately as long-time companions for over a decade ('Remember ten years ago when we sat at this exact booth...'). This is a direct contradiction regarding their prior acquaintance.\",\n      \"evidence\": [\n        \"VIKRAM (E02_S04): 'Never heard his name before last week, son. I have never met Dev Malhotra in my life.'\",\n        \"VIKRAM & DEV (E05_S03): 'How could I forget, old friend? You bought me my first silver pen that very evening.'\"\n      ],\n      \"suggested_fix\": \"Change Vikram's dialogue in Episode 2 so he acknowledges knowing Dev vaguely or pretends to be unfamiliar with him as part of a cover-up, while ensuring the scene context makes it a deliberate lie rather than a script continuity error.\",\n      \"confidence\": 0.99\n    }\n  ]\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "e719f9cc6e0a7e0b99cb54c1": {
+    "report": {
+      "contradictions": [
+        {
+          "type": "character_knowledge",
+          "severity": "high",
+          "scenes_involved": [
+            "E02_S04",
+            "E05_S03"
+          ],
+          "explanation": "Inspector Vikram tells Arjun in E02_S04 that he has never heard Dev Malhotra's name before last week and has never met him in his life. However, in E05_S03, it is revealed through their dialogue and shared history that Vikram and Dev have been close companions for over a decade, with Vikram recalling that Dev bought him a silver pen ten years ago.",
+          "evidence": [
+            "VIKRAM: \"Never heard his name before last week, son. I have never met Dev Malhotra in my life.\"",
+            "VIKRAM: \"How could I forget, old friend? You bought me my first silver pen that very evening.\""
+          ],
+          "suggested_fix": "Rewrite Vikram's denial in E02_S04 so that he pretends to be casual acquaintances with Dev rather than claiming he has never met or heard of him, or change the dialogue in E05_S03 to reflect a more recent alliance.",
+          "confidence": 0.99
+        }
+      ]
+    },
+    "raw_output": "{\n  \"contradictions\": [\n    {\n      \"type\": \"character_knowledge\",\n      \"severity\": \"high\",\n      \"scenes_involved\": [\"E02_S04\", \"E05_S03\"],\n      \"explanation\": \"Inspector Vikram tells Arjun in E02_S04 that he has never heard Dev Malhotra's name before last week and has never met him in his life. However, in E05_S03, it is revealed through their dialogue and shared history that Vikram and Dev have been close companions for over a decade, with Vikram recalling that Dev bought him a silver pen ten years ago.\",\n      \"evidence\": [\n        \"VIKRAM: \\\"Never heard his name before last week, son. I have never met Dev Malhotra in my life.\\\"\",\n        \"VIKRAM: \\\"How could I forget, old friend? You bought me my first silver pen that very evening.\\\"\"\n      ],\n      \"suggested_fix\": \"Rewrite Vikram's denial in E02_S04 so that he pretends to be casual acquaintances with Dev rather than claiming he has never met or heard of him, or change the dialogue in E05_S03 to reflect a more recent alliance.\",\n      \"confidence\": 0.99\n    }\n  ]\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "3e0bca9b0395a648b2b53854": {
+    "report": {
+      "contradictions": [
+        {
+          "type": "timeline",
+          "severity": "high",
+          "scenes_involved": [
+            "E08_S02",
+            "E10_S05"
+          ],
+          "explanation": "There is a direct contradiction regarding when Raghav Rao died relative to the events of the story. In Scene E08_S02, Suresh states he hid the truth 'for five months' since the forged transfer paper event. However, Scene E10_S05 is explicitly labeled as a flashback taking place 'THREE WEEKS BEFORE RAGHAV'S DEATH', showing Raghav writing a letter about the forgery and hiding it just before he died. If Raghav died three weeks after writing the letter, a five-month delay mentioned in E08_S02 does not align with the timeline of when the forgery and subsequent events occurred.",
+          "evidence": [
+            "SURESH: 'Arjun sir... I must tell you what I hid for five months. Dev threatened my daughter\\'s school job.'",
+            "[FLASHBACK — THREE WEEKS BEFORE RAGHAV'S DEATH]"
+          ],
+          "suggested_fix": "Align the duration in Suresh's dialogue in E08_S02 with the flashback timeline (e.g., changing 'five months' to 'three weeks') to maintain consistent chronology.",
+          "confidence": 0.92
+        }
+      ]
+    },
+    "raw_output": "{\n  \"contradictions\": [\n    {\n      \"type\": \"timeline\",\n      \"severity\": \"high\",\n      \"scenes_involved\": [\n        \"E08_S02\",\n        \"E10_S05\"\n      ],\n      \"explanation\": \"There is a direct contradiction regarding when Raghav Rao died relative to the events of the story. In Scene E08_S02, Suresh states he hid the truth 'for five months' since the forged transfer paper event. However, Scene E10_S05 is explicitly labeled as a flashback taking place 'THREE WEEKS BEFORE RAGHAV'S DEATH', showing Raghav writing a letter about the forgery and hiding it just before he died. If Raghav died three weeks after writing the letter, a five-month delay mentioned in E08_S02 does not align with the timeline of when the forgery and subsequent events occurred.\",\n      \"evidence\": [\n        \"SURESH: 'Arjun sir... I must tell you what I hid for five months. Dev threatened my daughter\\\\'s school job.'\",\n        \"[FLASHBACK — THREE WEEKS BEFORE RAGHAV'S DEATH]\"\n      ],\n      \"suggested_fix\": \"Align the duration in Suresh's dialogue in E08_S02 with the flashback timeline (e.g., changing 'five months' to 'three weeks') to maintain consistent chronology.\",\n      \"confidence\": 0.92\n    }\n  ]\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "9168d1e09c67b5dfb19695be": {
+    "report": {
+      "contradictions": []
+    },
+    "raw_output": "{\n  \"contradictions\": []\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "a88d0135dfdc0bcc3bc17d17": {
+    "report": {
+      "contradictions": []
+    },
+    "raw_output": "{\n  \"contradictions\": []\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "06a63cf9328c7873446b36fb": {
+    "report": {
+      "contradictions": []
+    },
+    "raw_output": "{\n  \"contradictions\": []\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "032189ffd8e8a3cf88d76d3b": {
+    "report": {
+      "contradictions": []
+    },
+    "raw_output": "{\n  \"contradictions\": []\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "23b0a00900ce9ee185e234aa": {
+    "report": {
+      "contradictions": []
+    },
+    "raw_output": "{\n  \"contradictions\": []\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "bea5691c856010608b3fe8d4": {
+    "report": {
+      "contradictions": []
+    },
+    "raw_output": "{\n  \"contradictions\": []\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "51d1f8f3c5058263f8529b72": {
+    "report": {
+      "contradictions": []
+    },
+    "raw_output": "{\n  \"contradictions\": []\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "d11c211e3108856f76ccf368": {
+    "report": {
+      "contradictions": [
+        {
+          "type": "object",
+          "severity": "high",
+          "scenes_involved": [
+            "E01_S06",
+            "E07_S02"
+          ],
+          "explanation": "In Scene E01_S06, Arjun explicitly places Raghav's beloved silver watch (with the cracked glass and engraved initials 'R.R.') inside his father's coffin, which is then lowered into the grave and nailed shut. However, in Scene E07_S02, Arjun is seen glancing down at that exact same silver watch strapped tightly around his left wrist.",
+          "evidence": [
+            "ARJUN: 'He wore that silver watch every day for thirty years. He would want it buried with him.' ... Gently, he places the silver watch inside the coffin beside his father's folded hands. The undertakers lower the lid and nail it shut.",
+            "ARJUN: 'Look at this time on Dad's silver watch—eight thirty already.' ... nervously glancing down at his father's silver watch withtena cracked glass and engraved initials 'R.R.' strapped tightly around his left wrist."
+          ],
+          "suggested_fix": "In E01_S06, have Arjun keep the silver watch instead of burying it, or in E07_S02 have Arjun look at a different pocket watch or clock.",
+          "confidence": 0.99
+        }
+      ]
+    },
+    "raw_output": "{\n  \"contradictions\": [\n    {\n      \"type\": \"object\",\n      \"severity\": \"high\",\n      \"scenes_involved\": [\n        \"E01_S06\",\n        \"E07_S02\"\n      ],\n      \"explanation\": \"In Scene E01_S06, Arjun explicitly places Raghav's beloved silver watch (with the cracked glass and engraved initials 'R.R.') inside his father's coffin, which is then lowered into the grave and nailed shut. However, in Scene E07_S02, Arjun is seen glancing down at that exact same silver watch strapped tightly around his left wrist.\",\n      \"evidence\": [\n        \"ARJUN: 'He wore that silver watch every day for thirty years. He would want it buried with him.' ... Gently, he places the silver watch inside the coffin beside his father's folded hands. The undertakers lower the lid and nail it shut.\",\n        \"ARJUN: 'Look at this time on Dad's silver watch—eight thirty already.' ... nervously glancing down at his father's silver watch withtena cracked glass and engraved initials 'R.R.' strapped tightly around his left wrist.\"\n      ],\n      \"suggested_fix\": \"In E01_S06, have Arjun keep the silver watch instead of burying it, or in E07_S02 have Arjun look at a different pocket watch or clock.\",\n      \"confidence\": 0.99\n    }\n  ]\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "2b441c073756377a74c8f8cd": {
+    "report": {
+      "contradictions": []
+    },
+    "raw_output": "{\n  \"contradictions\": []\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "fe1df5adb5c0a2a9ddeb5b68": {
+    "report": {
+      "contradictions": [
+        {
+          "type": "object",
+          "severity": "high",
+          "scenes_involved": [
+            "E01_S06",
+            "E07_S02"
+          ],
+          "explanation": "In Episode 1 Scene 6, Arjun explicitly places Raghav's beloved silver watch (with the cracked glass and engraved initials 'R.R.') inside the coffin during the funeral, and it is buried underground. However, in Episode 7 Scene 2, Arjun is wearing that exact same silver watch with the cracked glass and initials 'R.R.' on his wrist.",
+          "evidence": [
+            "ARJUN: 'He wore that silver watch every day for thirty years. He would want it buried with him.' ... Gently, he places the silver watch inside the coffin beside his father's folded hands. The undertakers lower the lid and nail it shut.",
+            "He pushes back his rolled shirt sleeve, nervously glancing down at his father's silver watch with the cracked glass and engraved initials 'R.R.' strapped tightly around his left wrist."
+          ],
+          "suggested_fix": "Change E01_S06 so that Arjun keeps the silver watch instead of burying it, or change E07_S02 so that Arjun is wearing a different item (such as a ring or chain) belonging to his father.",
+          "confidence": 0.99
+        }
+      ]
+    },
+    "raw_output": "{\n  \"contradictions\": [\n    {\n      \"type\": \"object\",\n      \"severity\": \"high\",\n      \"scenes_involved\": [\"E01_S06\", \"E07_S02\"],\n      \"explanation\": \"In Episode 1 Scene 6, Arjun explicitly places Raghav's beloved silver watch (with the cracked glass and engraved initials 'R.R.') inside the coffin during the funeral, and it is buried underground. However, in Episode 7 Scene 2, Arjun is wearing that exact same silver watch with the cracked glass and initials 'R.R.' on his wrist.\",\n      \"evidence\": [\n        \"ARJUN: 'He wore that silver watch every day for thirty years. He would want it buried with him.' ... Gently, he places the silver watch inside the coffin beside his father's folded hands. The undertakers lower the lid and nail it shut.\",\n        \"He pushes back his rolled shirt sleeve, nervously glancing down at his father's silver watch with the cracked glass and engraved initials 'R.R.' strapped tightly around his left wrist.\"\n      ],\n      \"suggested_fix\": \"Change E01_S06 so that Arjun keeps the silver watch instead of burying it, or change E07_S02 so that Arjun is wearing a different item (such as a ring or chain) belonging to his father.\",\n      \"confidence\": 0.99\n    }\n  ]\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "f65b3d5f10ccea9da2256553": {
+    "report": {
+      "contradictions": [
+        {
+          "type": "object",
+          "severity": "high",
+          "scenes_involved": [
+            "E01_S06",
+            "E07_S02"
+          ],
+          "explanation": "In Episode 1, Scene 6, Arjun explicitly buries Raghav's silver watch with the cracked glass and 'R.R.' initials inside the coffin during the funeral ('Gently, he places the silver watch inside the coffin beside his father's folded hands. The undertakers lower the lid and nail it shut'). However, in Episode 7, Scene 2, Arjun is wearing that exact same watch on his wrist ('glancing down at his father's silver watch with the cracked glass and engraved initials 'R.R.' strapped tightly around his left wrist').",
+          "evidence": [
+            "E01_S06: 'Gently, he places the silver watch inside the coffin beside his father's folded hands. The undertakers lower the lid and nail it shut.'",
+            "E07_S02: 'glancing down at his father's silver watch with the cracked glass and engraved initials 'R.R.' strapped tightly around his left wrist.'"
+          ],
+          "suggested_fix": "Change E01_S06 so that Arjun keeps the silver watch instead of burying it, or change E07_S02 so that Arjun is looking at a different keepsake (such as a pocket compass or a different family heirloom) that was not buried in the coffin.",
+          "confidence": 1.0
+        }
+      ]
+    },
+    "raw_output": "{\n  \"contradictions\": [\n    {\n      \"type\": \"object\",\n      \"severity\": \"high\",\n      \"scenes_involved\": [\n        \"E01_S06\",\n        \"E07_S02\"\n      ],\n      \"explanation\": \"In Episode 1, Scene 6, Arjun explicitly buries Raghav's silver watch with the cracked glass and 'R.R.' initials inside the coffin during the funeral ('Gently, he places the silver watch inside the coffin beside his father's folded hands. The undertakers lower the lid and nail it shut'). However, in Episode 7, Scene 2, Arjun is wearing that exact same watch on his wrist ('glancing down at his father's silver watch with the cracked glass and engraved initials 'R.R.' strapped tightly around his left wrist').\",\n      \"evidence\": [\n        \"E01_S06: 'Gently, he places the silver watch inside the coffin beside his father's folded hands. The undertakers lower the lid and nail it shut.'\",\n        \"E07_S02: 'glancing down at his father's silver watch with the cracked glass and engraved initials 'R.R.' strapped tightly around his left wrist.'\"\n      ],\n      \"suggested_fix\": \"Change E01_S06 so that Arjun keeps the silver watch instead of burying it, or change E07_S02 so that Arjun is looking at a different keepsake (such as a pocket compass or a different family heirloom) that was not buried in the coffin.\",\n      \"confidence\": 1.0\n    }\n  ]\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "743e820a187502ee428c7a83": {
+    "report": {
+      "contradictions": [
+        {
+          "type": "object",
+          "severity": "high",
+          "scenes_involved": [
+            "E08_S05",
+            "E09_S01"
+          ],
+          "explanation": "The family's blue Ambassador car is completely destroyed and reduced to charred metal by a petrol tank explosion and fire in Episode 8, Scene 5. However, in Episode 9, Scene 1, Arjun is miraculously driving the exact same blue Ambassador car with a freshly washed hood, intact glass windows, and a smoothly humming engine.",
+          "evidence": [
+            "Scene E08_S05: 'By the time neighbors douse the embers, the blue Ambassador is completely destroyed—reduced to a blackened, melted skeleton of twisted steel and ash.'",
+            "Scene E09_S01: 'Morning sunshine glints sharply across the freshly washed hood of the family's blue Ambassador car as Arjun steers smoothly down the highway... past both intact glass windows.'"
+          ],
+          "suggested_fix": "Rewrite Episode 9, Scene 1 so that Arjun and Suresh take a bus or borrow a different vehicle instead of driving the destroyed blue Ambassador.",
+          "confidence": 1.0
+        }
+      ]
+    },
+    "raw_output": "{\n  \"contradictions\": [\n    {\n      \"type\": \"object\",\n      \"severity\": \"high\",\n      \"scenes_involved\": [\"E08_S05\", \"E09_S01\"],\n      \"explanation\": \"The family's blue Ambassador car is completely destroyed and reduced to charred metal by a petrol tank explosion and fire in Episode 8, Scene 5. However, in Episode 9, Scene 1, Arjun is miraculously driving the exact same blue Ambassador car with a freshly washed hood, intact glass windows, and a smoothly humming engine.\",\n      \"evidence\": [\n        \"Scene E08_S05: 'By the time neighbors douse the embers, the blue Ambassador is completely destroyed—reduced to a blackened, melted skeleton of twisted steel and ash.'\",\n        \"Scene E09_S01: 'Morning sunshine glints sharply across the freshly washed hood of the family's blue Ambassador car as Arjun steers smoothly down the highway... past both intact glass windows.'\"\n      ],\n      \"suggested_fix\": \"Rewrite Episode 9, Scene 1 so that Arjun and Suresh take a bus or borrow a different vehicle instead of driving the destroyed blue Ambassador.\",\n      \"confidence\": 1.0\n    }\n  ]\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "8f26e3bc17f9809f4c8ff177": {
+    "report": {
+      "contradictions": [
+        {
+          "type": "object",
+          "severity": "high",
+          "scenes_involved": [
+            "E08_S05",
+            "E09_S01"
+          ],
+          "explanation": "The family's blue Ambassador car is completely destroyed and reduced to charred metal and twisted steel by a fire and petrol tank explosion in Episode 8. However, in Episode 9, Arjun is inexplicably driving the blue Ambassador down the highway as if nothing happened.",
+          "evidence": [
+            "Scene E08_S05: 'By the time neighbors douse the embers, the blue Ambassador is completely destroyed—reduced to a blackened, melted skeleton of twisted steel and ash.'",
+            "Scene E09_S01: 'Morning sunshine glints sharply across the freshly washed hood of the family's blue Ambassador car as Arjun steers smoothly down the highway...'"
+          ],
+          "suggested_fix": "Rewrite Scene E09_S01 to have Arjun and Suresh taking a morning bus or borrowing a different vehicle (such as a neighbor's jeep) to get to the courthouse.",
+          "confidence": 1.0
+        }
+      ]
+    },
+    "raw_output": "{\n  \"contradictions\": [\n    {\n      \"type\": \"object\",\n      \"severity\": \"high\",\n      \"scenes_involved\": [\"E08_S05\", \"E09_S01\"],\n      \"explanation\": \"The family's blue Ambassador car is completely destroyed and reduced to charred metal and twisted steel by a fire and petrol tank explosion in Episode 8. However, in Episode 9, Arjun is inexplicably driving the blue Ambassador down the highway as if nothing happened.\",\n      \"evidence\": [\n        \"Scene E08_S05: 'By the time neighbors douse the embers, the blue Ambassador is completely destroyed—reduced to a blackened, melted skeleton of twisted steel and ash.'\",\n        \"Scene E09_S01: 'Morning sunshine glints sharply across the freshly washed hood of the family's blue Ambassador car as Arjun steers smoothly down the highway...'\"\n      ],\n      \"suggested_fix\": \"Rewrite Scene E09_S01 to have Arjun and Suresh taking a morning bus or borrowing a different vehicle (such as a neighbor's jeep) to get to the courthouse.\",\n      \"confidence\": 1.0\n    }\n  ]\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "e1c1c3cf569144c902ed534c": {
+    "report": {
+      "contradictions": [
+        {
+          "type": "character_knowledge",
+          "severity": "high",
+          "scenes_involved": [
+            "E04_S02",
+            "E07_S04"
+          ],
+          "explanation": "Rohan claims in E04_S02 that he has never left Nandipuram, not even for a weekend trip, college, or past the railway bridge. However, in E07_S04, Rohan casually mentions his 'hostel theft back during my college days in Pune' and his 'roommates in Pune,' which directly contradicts his prior statement about never leaving town or attending college outside.",
+          "evidence": [
+            "ROHAN: 'I have never left Nandipuram—not even for a weekend trip.' (E04_S02)",
+            "ROHAN: '...back during my college days in Pune' and 'my roommates in Pune' (E07_S04)"
+          ],
+          "suggested_fix": "Revise Rohan's dialogue in either E04_S02 to acknowledge he spent some time away for college or remove the specific reference to Pune in E07_S04, replacing it with a local reference.",
+          "confidence": 0.99
+        }
+      ]
+    },
+    "raw_output": "{\n  \"contradictions\": [\n    {\n      \"type\": \"character_knowledge\",\n      \"severity\": \"high\",\n      \"scenes_involved\": [\n        \"E04_S02\",\n        \"E07_S04\"\n      ],\n      \"explanation\": \"Rohan claims in E04_S02 that he has never left Nandipuram, not even for a weekend trip, college, or past the railway bridge. However, in E07_S04, Rohan casually mentions his 'hostel theft back during my college days in Pune' and his 'roommates in Pune,' which directly contradicts his prior statement about never leaving town or attending college outside.\",\n      \"evidence\": [\n        \"ROHAN: 'I have never left Nandipuram—not even for a weekend trip.' (E04_S02)\",\n        \"ROHAN: '...back during my college days in Pune' and 'my roommates in Pune' (E07_S04)\"\n      ],\n      \"suggested_fix\": \"Revise Rohan's dialogue in either E04_S02 to acknowledge he spent some time away for college or remove the specific reference to Pune in E07_S04, replacing it with a local reference.\",\n      \"confidence\": 0.99\n    }\n  ]\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "d52c1c20b919de87c2ea39b8": {
+    "report": {
+      "contradictions": [
+        {
+          "type": "character_knowledge",
+          "severity": "high",
+          "scenes_involved": [
+            "E04_S02",
+            "E07_S04"
+          ],
+          "explanation": "Rohan contradicts his own backstory regarding whether he has ever left town. In E04_S02, Rohan explicitly states to Arjun that he has never left Nandipuram and has 'never stepped past the railway bridge'—denying ever taking a trip or going to college outside. However, in E07_S04, Rohan casually mentions memories from 'my college days in Pune' and his 'roommates in Pune'.",
+          "evidence": [
+            "ROHAN: 'I have never left Nandipuram—not even for a weekend trip... Never stepped past the railway bridge.' (E04_S02)",
+            "ROHAN: 'That crowbar trick reminds me of a hostel theft back during my college days in Pune... my roommates in Pune laughed about that lock for an entire semester.' (E07_S04)"
+          ],
+          "suggested_fix": "Revise Rohan's dialogue in either E04_S02 to acknowledge he went away for college briefly, or change E07_S04 to reference a local boarding school or a story told by someone else.",
+          "confidence": 0.99
+        }
+      ]
+    },
+    "raw_output": "{\n  \"contradictions\": [\n    {\n      \"type\": \"character_knowledge\",\n      \"severity\": \"high\",\n      \"scenes_involved\": [\n        \"E04_S02\",\n        \"E07_S04\"\n      ],\n      \"explanation\": \"Rohan contradicts his own backstory regarding whether he has ever left town. In E04_S02, Rohan explicitly states to Arjun that he has never left Nandipuram and has 'never stepped past the railway bridge'—denying ever taking a trip or going to college outside. However, in E07_S04, Rohan casually mentions memories from 'my college days in Pune' and his 'roommates in Pune'.\",\n      \"evidence\": [\n        \"ROHAN: 'I have never left Nandipuram—not even for a weekend trip... Never stepped past the railway bridge.' (E04_S02)\",\n        \"ROHAN: 'That crowbar trick reminds me of a hostel theft back during my college days in Pune... my roommates in Pune laughed about that lock for an entire semester.' (E07_S04)\"\n      ],\n      \"suggested_fix\": \"Revise Rohan's dialogue in either E04_S02 to acknowledge he went away for college briefly, or change E07_S04 to reference a local boarding school or a story told by someone else.\",\n      \"confidence\": 0.99\n    }\n  ]\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "23977fba73a3c0f285fa0be5": {
+    "report": {
+      "contradictions": [
+        {
+          "type": "character_knowledge",
+          "severity": "high",
+          "scenes_involved": [
+            "E02_S04",
+            "E05_S03"
+          ],
+          "explanation": "In Episode 2, Scene 4, Inspector Vikram explicitly tells Arjun that he has never heard Dev Malhotra's name before last week and has never met him in his life. However, in Episode 5, Scene 3, Vikram and Dev reminisce about sitting at the exact same dhaba booth ten years prior after a quarry bid went through, and Dev bought Vikram a silver pen that very evening, proving they have known each other for over a decade.",
+          "evidence": [
+            "VIKRAM: \"Never heard his name before last week, son. I have never met Dev Malhotra in my life.\"",
+            "DEV: \"Remember ten years ago when we sat at this exact booth after the quarry bid went through?\" / VIKRAM: \"How could I forget, old friend? You bought me my first silver pen that very evening.\""
+          ],
+          "suggested_fix": "Rewrite Vikram's dialogue in E02_S04 so that he acknowledges knowing Dev casually or conceals their relationship instead of flatly claiming he has never heard of him.",
+          "confidence": 1.0
+        }
+      ]
+    },
+    "raw_output": "{\n  \"contradictions\": [\n    {\n      \"type\": \"character_knowledge\",\n      \"severity\": \"high\",\n      \"scenes_involved\": [\"E02_S04\", \"E05_S03\"],\n      \"explanation\": \"In Episode 2, Scene 4, Inspector Vikram explicitly tells Arjun that he has never heard Dev Malhotra's name before last week and has never met him in his life. However, in Episode 5, Scene 3, Vikram and Dev reminisce about sitting at the exact same dhaba booth ten years prior after a quarry bid went through, and Dev bought Vikram a silver pen that very evening, proving they have known each other for over a decade.\",\n      \"evidence\": [\n        \"VIKRAM: \\\"Never heard his name before last week, son. I have never met Dev Malhotra in my life.\\\"\",\n        \"DEV: \\\"Remember ten years ago when we sat at this exact booth after the quarry bid went through?\\\" / VIKRAM: \\\"How could I forget, old friend? You bought me my first silver pen that very evening.\\\"\"\n      ],\n      \"suggested_fix\": \"Rewrite Vikram's dialogue in E02_S04 so that he acknowledges knowing Dev casually or conceals their relationship instead of flatly claiming he has never heard of him.\",\n      \"confidence\": 1.0\n    }\n  ]\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "f1f09da03cc4a9b7921d42de": {
+    "report": {
+      "contradictions": [
+        {
+          "type": "character_knowledge",
+          "severity": "high",
+          "scenes_involved": [
+            "E02_S04",
+            "E05_S03"
+          ],
+          "explanation": "In E02_S04, Inspector Vikram explicitly tells Arjun that he has never met Dev Malhotra in his life and never heard his name before the previous week. However, in E05_S03, Vikram and Dev reminisce about sitting at the exact same dhaba ten years prior when a quarry bid went through, and Dev bought Vikram a silver pen, proving they have known each other and worked together for over a decade.",
+          "evidence": [
+            "VIKRAM (E02_S04): \"Never heard his name before last week, son. I have never met Dev Malhotra in my life.\"",
+            "DEV (E05_S03): \"Remember ten years ago when we sat at this exact booth after the quarry bid went through?\" / VIKRAM (E05_S03): \"How could I forget, old friend? You bought me my first silver pen that very evening.\""
+          ],
+          "suggested_fix": "Change Vikram's dialogue in E02_S04 to acknowledge he knows Dev professionally or feign a neutral official relationship instead of claiming he has never met him.",
+          "confidence": 1.0
+        }
+      ]
+    },
+    "raw_output": "{\n  \"contradictions\": [\n    {\n      \"type\": \"character_knowledge\",\n      \"severity\": \"high\",\n      \"scenes_involved\": [\"E02_S04\", \"E05_S03\"],\n      \"explanation\": \"In E02_S04, Inspector Vikram explicitly tells Arjun that he has never met Dev Malhotra in his life and never heard his name before the previous week. However, in E05_S03, Vikram and Dev reminisce about sitting at the exact same dhaba ten years prior when a quarry bid went through, and Dev bought Vikram a silver pen, proving they have known each other and worked together for over a decade.\",\n      \"evidence\": [\n        \"VIKRAM (E02_S04): \\\"Never heard his name before last week, son. I have never met Dev Malhotra in my life.\\\"\",\n        \"DEV (E05_S03): \\\"Remember ten years ago when we sat at this exact booth after the quarry bid went through?\\\" / VIKRAM (E05_S03): \\\"How could I forget, old friend? You bought me my first silver pen that very evening.\\\"\"\n      ],\n      \"suggested_fix\": \"Change Vikram's dialogue in E02_S04 to acknowledge he knows Dev professionally or feign a neutral official relationship instead of claiming he has never met him.\",\n      \"confidence\": 1.0\n    }\n  ]\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "0839d6c7da8adbf3a52d871c": {
+    "report": {
+      "contradictions": [
+        {
+          "type": "character_knowledge",
+          "severity": "high",
+          "scenes_involved": [
+            "E03_S03",
+            "E08_S01"
+          ],
+          "explanation": "Kamala is explicitly established as completely blind ('Completely blind since the cataracts stole her sight five years ago') in E03_S03. However, in E08_S01, she is described as physically reading a newspaper ('raises the broadsheet closer to her face, squinting carefully over the black printed columns', 'I spotted it straight away'), which directly contradicts her blindness and inability to see text.",
+          "evidence": [
+            "Completely blind since the cataracts stole her sight five years ago, she keeps her pale eyes turned calmly toward the ceiling (E03_S03)",
+            "She raises the broadsheet closer to her face, squinting carefully over the black printed columns and turning slowly to page three (E08_S01)"
+          ],
+          "suggested_fix": "Rewrite E08_S01 so that Meera reads the newspaper aloud to Kamala, or have Kamala listen to it rather than squinting at and reading the printed columns herself.",
+          "confidence": 0.99
+        }
+      ]
+    },
+    "raw_output": "{\n  \"contradictions\": [\n    {\n      \"type\": \"character_knowledge\",\n      \"severity\": \"high\",\n      \"scenes_involved\": [\"E03_S03\", \"E08_S01\"],\n      \"explanation\": \"Kamala is explicitly established as completely blind ('Completely blind since the cataracts stole her sight five years ago') in E03_S03. However, in E08_S01, she is described as physically reading a newspaper ('raises the broadsheet closer to her face, squinting carefully over the black printed columns', 'I spotted it straight away'), which directly contradicts her blindness and inability to see text.\",\n      \"evidence\": [\n        \"Completely blind since the cataracts stole her sight five years ago, she keeps her pale eyes turned calmly toward the ceiling (E03_S03)\",\n        \"She raises the broadsheet closer to her face, squinting carefully over the black printed columns and turning slowly to page three (E08_S01)\"\n      ],\n      \"suggested_fix\": \"Rewrite E08_S01 so that Meera reads the newspaper aloud to Kamala, or have Kamala listen to it rather than squinting at and reading the printed columns herself.\",\n      \"confidence\": 0.99\n    }\n  ]\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "329483576b180a5bae61804f": {
+    "report": {
+      "contradictions": []
+    },
+    "raw_output": "{\n  \"contradictions\": []\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "8b8824dba5f218531578876c": {
+    "report": {
+      "contradictions": []
+    },
+    "raw_output": "{\n  \"contradictions\": []\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "5fb604d499224de07e71d996": {
+    "report": {
+      "contradictions": []
+    },
+    "raw_output": "{\n  \"contradictions\": []\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "14d1feed267722c6da114d20": {
+    "report": {
+      "contradictions": [
+        {
+          "type": "timeline",
+          "severity": "medium",
+          "scenes_involved": [
+            "E06_S02",
+            "E09_S02"
+          ],
+          "explanation": "Meera's dialogue about the duration of their father's death is inconsistent. In E06_S02, she states she found the letter 'The night Dad was buried', implying a recent funeral. However, in E09_S02, she states, 'Dad died two years ago, and we are only clearing his name today', suggesting a multi-year gap since his death.",
+          "evidence": [
+            "MEERA: 'The night Dad was buried, I found a loose board inside the study.' (Scene E06_S02)",
+            "MEERA: 'Dad died two years ago, and we are only clearing his name today.' (Scene E09_S02)"
+          ],
+          "suggested_fix": "Adjust the dialogue in E06_S02 or E09_S02 so that the timeline of Raghav's death and burial is consistent.",
+          "confidence": 0.9
+        }
+      ]
+    },
+    "raw_output": "{\n  \"contradictions\": [\n    {\n      \"type\": \"timeline\",\n      \"severity\": \"medium\",\n      \"scenes_involved\": [\n        \"E06_S02\",\n        \"E09_S02\"\n      ],\n      \"explanation\": \"Meera's dialogue about the duration of their father's death is inconsistent. In E06_S02, she states she found the letter 'The night Dad was buried', implying a recent funeral. However, in E09_S02, she states, 'Dad died two years ago, and we are only clearing his name today', suggesting a multi-year gap since his death.\",\n      \"evidence\": [\n        \"MEERA: 'The night Dad was buried, I found a loose board inside the study.' (Scene E06_S02)\",\n        \"MEERA: 'Dad died two years ago, and we are only clearing his name today.' (Scene E09_S02)\"\n      ],\n      \"suggested_fix\": \"Adjust the dialogue in E06_S02 or E09_S02 so that the timeline of Raghav's death and burial is consistent.\",\n      \"confidence\": 0.90\n    }\n  ]\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "e545f7428785c681be026ddd": {
+    "report": {
+      "contradictions": []
+    },
+    "raw_output": "{\n  \"contradictions\": []\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "6deba1a948e2f86da291bbed": {
+    "report": {
+      "contradictions": [
+        {
+          "type": "timeline",
+          "severity": "medium",
+          "scenes_involved": [
+            "E09_S02",
+            "E09_S03"
+          ],
+          "explanation": "Meera states in E09_S02 that their father (Raghav Rao) died two years ago ('Dad died two years ago, and we are only clearing his name today' / 'Two years without him has been painful enough'). However, earlier scenes establish that Raghav Rao was alive and bedridden/sick during the events surrounding the deed forgery and the surveyor's visit in March (E01_S03 mentions his fever and checking maps, E04_S01 places the surveyor in March, E06_S05 features Raghav's confession about Dev altering the deed while Raghav lay sick). Furthermore, Episode 1 through Episode 10 depict a continuous, fast-paced sequence of events over a few weeks or months (planning to visit the revenue office, finding the register missing, getting threatening notes, photocopying the letter, going to court), making a sudden two-year time jump right before the courthouse scenes chronologically inconsistent with the immediate narrative flow.",
+          "evidence": [
+            "MEERA: 'Dad died two years ago, and we are only clearing his name today.'",
+            "MEERA: 'Two years without him has been painful enough.'"
+          ],
+          "suggested_fix": "Change Meera's dialogue in E09_S02 to reflect a shorter duration (e.g., 'months' instead of 'years') to match the timeline established in the preceding scenes.",
+          "confidence": 0.92
+        }
+      ]
+    },
+    "raw_output": "{\n  \"contradictions\": [\n    {\n      \"type\": \"timeline\",\n      \"severity\": \"medium\",\n      \"scenes_involved\": [\"E09_S02\", \"E09_S03\"],\n      \"explanation\": \"Meera states in E09_S02 that their father (Raghav Rao) died two years ago ('Dad died two years ago, and we are only clearing his name today' / 'Two years without him has been painful enough'). However, earlier scenes establish that Raghav Rao was alive and bedridden/sick during the events surrounding the deed forgery and the surveyor's visit in March (E01_S03 mentions his fever and checking maps, E04_S01 places the surveyor in March, E06_S05 features Raghav's confession about Dev altering the deed while Raghav lay sick). Furthermore, Episode 1 through Episode 10 depict a continuous, fast-paced sequence of events over a few weeks or months (planning to visit the revenue office, finding the register missing, getting threatening notes, photocopying the letter, going to court), making a sudden two-year time jump right before the courthouse scenes chronologically inconsistent with the immediate narrative flow.\",\n      \"evidence\": [\n        \"MEERA: 'Dad died two years ago, and we are only clearing his name today.'\",\n        \"MEERA: 'Two years without him has been painful enough.'\"\n      ],\n      \"suggested_fix\": \"Change Meera's dialogue in E09_S02 to reflect a shorter duration (e.g., 'months' instead of 'years') to match the timeline established in the preceding scenes.\",\n      \"confidence\": 0.92\n    }\n  ]\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "84d96c775495d105143b41d8": {
+    "report": {
+      "contradictions": [
+        {
+          "type": "object",
+          "severity": "high",
+          "scenes_involved": [
+            "E08_S05",
+            "E09_S01"
+          ],
+          "explanation": "The family's blue Ambassador car is completely destroyed and reduced to charred, melted metal by a petrol bomb explosion in Scene E08_S05. However, in the very next scene (E09_S01), Arjun and Suresh drive away in the exact same blue Ambassador, which is described as having a freshly washed hood, intact glass windows, and running smoothly.",
+          "evidence": [
+            "Suresh: 'The tires, the seats, the engine—every single inch burned completely to ash.' (E08_S05)",
+            "Arjun: 'Almost there, Suresh. This old blue Ambassador runs smoother than ever on open tarmac.' (E09_S01)"
+          ],
+          "suggested_fix": "Rewrite E08_S05 so that the carport fire damages a different vehicle or leaves the Ambassador salvageable, or arrange for them to take a different vehicle or a newly rented car in E09_S01.",
+          "confidence": 1.0
+        }
+      ]
+    },
+    "raw_output": "{\n  \"contradictions\": [\n    {\n      \"type\": \"object\",\n      \"severity\": \"high\",\n      \"scenes_involved\": [\n        \"E08_S05\",\n        \"E09_S01\"\n      ],\n      \"explanation\": \"The family's blue Ambassador car is completely destroyed and reduced to charred, melted metal by a petrol bomb explosion in Scene E08_S05. However, in the very next scene (E09_S01), Arjun and Suresh drive away in the exact same blue Ambassador, which is described as having a freshly washed hood, intact glass windows, and running smoothly.\",\n      \"evidence\": [\n        \"Suresh: 'The tires, the seats, the engine—every single inch burned completely to ash.' (E08_S05)\",\n        \"Arjun: 'Almost there, Suresh. This old blue Ambassador runs smoother than ever on open tarmac.' (E09_S01)\"\n      ],\n      \"suggested_fix\": \"Rewrite E08_S05 so that the carport fire damages a different vehicle or leaves the Ambassador salvageable, or arrange for them to take a different vehicle or a newly rented car in E09_S01.\",\n      \"confidence\": 1.0\n    }\n  ]\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "fe61a44384b14277e84f78de": {
+    "report": {
+      "contradictions": []
+    },
+    "raw_output": "{\n  \"contradictions\": []\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "b5fba1c5f800b32e68608875": {
+    "report": {
+      "contradictions": []
+    },
+    "raw_output": "{\n  \"contradictions\": []\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "3950a74fbcc59606286d81a8": {
+    "report": {
+      "contradictions": []
+    },
+    "raw_output": "{\n  \"contradictions\": []\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "d76877fd45a6c3c844608b4b": {
+    "report": {
+      "contradictions": []
+    },
+    "raw_output": "{\n  \"contradictions\": []\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "a0ccfc337b5d8b4f86e326e5": {
+    "report": {
+      "contradictions": [
+        {
+          "type": "object",
+          "severity": "high",
+          "scenes_involved": [
+            "E01_S06",
+            "E07_S02"
+          ],
+          "explanation": "In E01_S06, Arjun explicitly places Raghav's silver watch inside the rosewood coffin during the funeral, and it is buried underground with him (\"He wore that silver watch every day for thirty years. He would want it buried with him.\"). However, in E07_S02, Arjun is seen wearing that exact same silver watch with the cracked glass and engraved initials 'R.R.' on his left wrist.",
+          "evidence": [
+            "ARJUN: 'He wore that silver watch every day for thirty years. He would want it buried with him.' (Scene E01_S06)",
+            "ARJUN: 'Look at the time on Dad's silver watch—eight thirty already.' ... strapped tightly around his left wrist. (Scene E07_S02)"
+          ],
+          "suggested_fix": "Change E01_S06 so that Arjun keeps the watch instead of burying it, or change E07_S02 so that Arjun is wearing a different item (such as a pocket watch or ring) belonging to his father.",
+          "confidence": 1.0
+        }
+      ]
+    },
+    "raw_output": "{\n  \"contradictions\": [\n    {\n      \"type\": \"object\",\n      \"severity\": \"high\",\n      \"scenes_involved\": [\n        \"E01_S06\",\n        \"E07_S02\"\n      ],\n      \"explanation\": \"In E01_S06, Arjun explicitly places Raghav's silver watch inside the rosewood coffin during the funeral, and it is buried underground with him (\\\"He wore that silver watch every day for thirty years. He would want it buried with him.\\\"). However, in E07_S02, Arjun is seen wearing that exact same silver watch with the cracked glass and engraved initials 'R.R.' on his left wrist.\",\n      \"evidence\": [\n        \"ARJUN: 'He wore that silver watch every day for thirty years. He would want it buried with him.' (Scene E01_S06)\",\n        \"ARJUN: 'Look at the time on Dad's silver watch—eight thirty already.' ... strapped tightly around his left wrist. (Scene E07_S02)\"\n      ],\n      \"suggested_fix\": \"Change E01_S06 so that Arjun keeps the watch instead of burying it, or change E07_S02 so that Arjun is wearing a different item (such as a pocket watch or ring) belonging to his father.\",\n      \"confidence\": 1.0\n    }\n  ]\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "7a3518f6bbbe310a7aca363f": {
+    "report": {
+      "contradictions": [
+        {
+          "type": "object",
+          "severity": "high",
+          "scenes_involved": [
+            "E01_S06",
+            "E07_S02"
+          ],
+          "explanation": "In Episode 1, Scene 6, Arjun explicitly places Raghav's beloved silver watch with the cracked glass and 'R.R.' initials inside the rosewood coffin and has it buried under damp red earth. However, in Episode 7, Scene 2, Arjun is wearing that exact same silver watch with the cracked glass and 'R.R.' initials on his left wrist.",
+          "evidence": [
+            "Arjun kneels by the rosewood coffin, his knuckles pale as he unclasps Raghav's beloved silver watch with the cracked glass and engraved initials 'R.R.' from his pocket. Gently, he places the silver watch inside the coffin beside his father's folded hands.",
+            "He pushes back his rolled shirt sleeve, nervously glancing down at his father's silver watch with the cracked glass and engraved initials 'R.R.' strapped tightly around his left wrist."
+          ],
+          "suggested_fix": "In Episode 1, have Arjun keep the silver watch instead of burying it, or in Episode 7 have him retrieve it or wear a different heirloom.",
+          "confidence": 1.0
+        }
+      ]
+    },
+    "raw_output": "{\n  \"contradictions\": [\n    {\n      \"type\": \"object\",\n      \"severity\": \"high\",\n      \"scenes_involved\": [\n        \"E01_S06\",\n        \"E07_S02\"\n      ],\n      \"explanation\": \"In Episode 1, Scene 6, Arjun explicitly places Raghav's beloved silver watch with the cracked glass and 'R.R.' initials inside the rosewood coffin and has it buried under damp red earth. However, in Episode 7, Scene 2, Arjun is wearing that exact same silver watch with the cracked glass and 'R.R.' initials on his left wrist.\",\n      \"evidence\": [\n        \"Arjun kneels by the rosewood coffin, his knuckles pale as he unclasps Raghav's beloved silver watch with the cracked glass and engraved initials 'R.R.' from his pocket. Gently, he places the silver watch inside the coffin beside his father's folded hands.\",\n        \"He pushes back his rolled shirt sleeve, nervously glancing down at his father's silver watch with the cracked glass and engraved initials 'R.R.' strapped tightly around his left wrist.\"\n      ],\n      \"suggested_fix\": \"In Episode 1, have Arjun keep the silver watch instead of burying it, or in Episode 7 have him retrieve it or wear a different heirloom.\",\n      \"confidence\": 1.0\n    }\n  ]\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "175ba70dc49bb937d280a00b": {
+    "report": {
+      "contradictions": [
+        {
+          "type": "object",
+          "severity": "high",
+          "scenes_involved": [
+            "E08_S05",
+            "E09_S01"
+          ],
+          "explanation": "The family's blue Ambassador car is completely destroyed by a petrol tank explosion and reduced to a blackened skeleton in Episode 8, Scene 5. However, in the very next episode (Episode 9, Scene 1), the car is miraculously intact, freshly washed, and being driven down the highway as if nothing happened.",
+          "evidence": [
+            "E08_S05: 'By the time neighbors douse the embers, the blue Ambassador is completely destroyed—reduced to a blackened, melted skeleton of twisted steel and ash.'",
+            "E09_S01: 'Morning sunshine glints sharply across the freshly washed hood of the family's blue Ambassador car as Arjun steers smoothly down the highway... both intact glass windows.'"
+          ],
+          "suggested_fix": "Rewrite E09_S01 so that Arjun and Suresh travel to the courthouse using a different form of transportation, such as hiring a taxi, taking a bus, or using Rohan's vehicle, since the Ambassador was permanently destroyed.",
+          "confidence": 1.0
+        }
+      ]
+    },
+    "raw_output": "{\n  \"contradictions\": [\n    {\n      \"type\": \"object\",\n      \"severity\": \"high\",\n      \"scenes_involved\": [\"E08_S05\", \"E09_S01\"],\n      \"explanation\": \"The family's blue Ambassador car is completely destroyed by a petrol tank explosion and reduced to a blackened skeleton in Episode 8, Scene 5. However, in the very next episode (Episode 9, Scene 1), the car is miraculously intact, freshly washed, and being driven down the highway as if nothing happened.\",\n      \"evidence\": [\n        \"E08_S05: 'By the time neighbors douse the embers, the blue Ambassador is completely destroyed—reduced to a blackened, melted skeleton of twisted steel and ash.'\",\n        \"E09_S01: 'Morning sunshine glints sharply across the freshly washed hood of the family's blue Ambassador car as Arjun steers smoothly down the highway... both intact glass windows.'\"\n      ],\n      \"suggested_fix\": \"Rewrite E09_S01 so that Arjun and Suresh travel to the courthouse using a different form of transportation, such as hiring a taxi, taking a bus, or using Rohan's vehicle, since the Ambassador was permanently destroyed.\",\n      \"confidence\": 1.0\n    }\n  ]\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "bcddb720b821206bf37da90a": {
+    "report": {
+      "contradictions": [
+        {
+          "type": "object",
+          "severity": "high",
+          "scenes_involved": [
+            "E08_S05",
+            "E09_S01"
+          ],
+          "explanation": "The blue Ambassador is completely destroyed, burned to ash, and reduced to melted twisted steel in Episode 8, but is driven again completely intact in Episode 9.",
+          "evidence": [
+            "ARJUN: 'My father's blue Ambassador... totally destroyed. Reduced to charred metal.'",
+            "ARJUN: 'Morning sunshine glints sharply across the freshly washed hood of the family's blue Ambassador car as Arjun steers smoothly down the highway...'"
+          ],
+          "suggested_fix": "Rewrite E09_S01 so that Arjun and Suresh rent a vehicle, borrow a car, or take the bus instead of driving the destroyed blue Ambassador.",
+          "confidence": 0.99
+        }
+      ]
+    },
+    "raw_output": "{\n  \"contradictions\": [\n    {\n      \"type\": \"object\",\n      \"severity\": \"high\",\n      \"scenes_involved\": [\n        \"E08_S05\",\n        \"E09_S01\"\n      ],\n      \"explanation\": \"The blue Ambassador is completely destroyed, burned to ash, and reduced to melted twisted steel in Episode 8, but is driven again completely intact in Episode 9.\",\n      \"evidence\": [\n        \"ARJUN: 'My father's blue Ambassador... totally destroyed. Reduced to charred metal.'\",\n        \"ARJUN: 'Morning sunshine glints sharply across the freshly washed hood of the family's blue Ambassador car as Arjun steers smoothly down the highway...'\"\n      ],\n      \"suggested_fix\": \"Rewrite E09_S01 so that Arjun and Suresh rent a vehicle, borrow a car, or take the bus instead of driving the destroyed blue Ambassador.\",\n      \"confidence\": 0.99\n    }\n  ]\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "5ffdc1f1106434b6540fe889": {
+    "report": {
+      "contradictions": []
+    },
+    "raw_output": "{\n  \"contradictions\": []\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "99aaed094a5bf6dd719e002d": {
+    "report": {
+      "contradictions": [
+        {
+          "type": "character_knowledge",
+          "severity": "high",
+          "scenes_involved": [
+            "E04_S02",
+            "E07_S04"
+          ],
+          "explanation": "In Episode 4, Scene 2, Rohan explicitly states to Arjun that he has never left Nandipuram, never even gone on a weekend trip or attended college outside, and has never stepped past the railway bridge. However, in Episode 7, Scene 4, Rohan casually mentions his 'college days in Pune' and having roommates there.",
+          "evidence": [
+            "ROHAN: 'Not for a single day. I have never left Nandipuram—not even for a weekend trip.' (E04_S02)",
+            "ROHAN: '...reminds me of a hostel theft back during my college days in Pune.' (E07_S04)"
+          ],
+          "suggested_fix": "Revise either Rohan's dialogue in E04_S02 (to acknowledge he did briefly attend college away before returning) or his reference in E07_S04 (to attribute the hostel story to a friend or a different past period when he lived outside Nandipuram).",
+          "confidence": 0.98
+        }
+      ]
+    },
+    "raw_output": "{\n  \"contradictions\": [\n    {\n      \"type\": \"character_knowledge\",\n      \"severity\": \"high\",\n      \"scenes_involved\": [\"E04_S02\", \"E07_S04\"],\n      \"explanation\": \"In Episode 4, Scene 2, Rohan explicitly states to Arjun that he has never left Nandipuram, never even gone on a weekend trip or attended college outside, and has never stepped past the railway bridge. However, in Episode 7, Scene 4, Rohan casually mentions his 'college days in Pune' and having roommates there.\",\n      \"evidence\": [\n        \"ROHAN: 'Not for a single day. I have never left Nandipuram—not even for a weekend trip.' (E04_S02)\",\n        \"ROHAN: '...reminds me of a hostel theft back during my college days in Pune.' (E07_S04)\"\n      ],\n      \"suggested_fix\": \"Revise either Rohan's dialogue in E04_S02 (to acknowledge he did briefly attend college away before returning) or his reference in E07_S04 (to attribute the hostel story to a friend or a different past period when he lived outside Nandipuram).\",\n      \"confidence\": 0.98\n    }\n  ]\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "821b9cb9417d209049fc3a6e": {
+    "report": {
+      "contradictions": [
+        {
+          "type": "character_knowledge",
+          "severity": "high",
+          "scenes_involved": [
+            "E02_S04",
+            "E04_S06",
+            "E05_S03"
+          ],
+          "explanation": "In Episode 2, Scene 4, Inspector Vikram explicitly tells Arjun that he has never heard of Dev Malhotra before last week and has never met him in his life. However, subsequent scenes reveal they have a deep, long-standing alliance: they are secretly conspiring in Episode 4, Scene 6, and in Episode 5, Scene 3, they reminisce about sitting at the same dhaba ten years prior and how Dev bought Vikram his first silver pen.",
+          "evidence": [
+            "VIKRAM: \"Never heard his name before last week, son. I have never met Dev Malhotra in my life.\"",
+            "VIKRAM: \"How could I forget, old friend? You bought me my first silver pen that very evening.\""
+          ],
+          "suggested_fix": "Rewrite Vikram's dialogue in Episode 2, Scene 4 so that he pretends to barely know Dev or distances himself without claiming complete ignorance, or move their clandestine interactions to occur after Episode 2.",
+          "confidence": 1.0
+        }
+      ]
+    },
+    "raw_output": "{\n  \"contradictions\": [\n    {\n      \"type\": \"character_knowledge\",\n      \"severity\": \"high\",\n      \"scenes_involved\": [\n        \"E02_S04\",\n        \"E04_S06\",\n        \"E05_S03\"\n      ],\n      \"explanation\": \"In Episode 2, Scene 4, Inspector Vikram explicitly tells Arjun that he has never heard of Dev Malhotra before last week and has never met him in his life. However, subsequent scenes reveal they have a deep, long-standing alliance: they are secretly conspiring in Episode 4, Scene 6, and in Episode 5, Scene 3, they reminisce about sitting at the same dhaba ten years prior and how Dev bought Vikram his first silver pen.\",\n      \"evidence\": [\n        \"VIKRAM: \\\"Never heard his name before last week, son. I have never met Dev Malhotra in my life.\\\"\",\n        \"VIKRAM: \\\"How could I forget, old friend? You bought me my first silver pen that very evening.\\\"\"\n      ],\n      \"suggested_fix\": \"Rewrite Vikram's dialogue in Episode 2, Scene 4 so that he pretends to barely know Dev or distances himself without claiming complete ignorance, or move their clandestine interactions to occur after Episode 2.\",\n      \"confidence\": 1.0\n    }\n  ]\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "7cd418ab7e5ab0734c3332c7": {
+    "report": {
+      "contradictions": [
+        {
+          "type": "character_knowledge",
+          "severity": "high",
+          "scenes_involved": [
+            "E02_S04",
+            "E05_S03"
+          ],
+          "explanation": "Inspector Vikram tells Arjun in E02_S04 that he has never heard of Dev Malhotra before last week and has never met him in his life. However, in E05_S03, Vikram and Dev reminisce about sitting at a roadside dhaba ten years ago after a quarry bid, with Dev buying Vikram a silver pen that evening, proving they have known and worked with each other for over a decade.",
+          "evidence": [
+            "VIKRAM: 'Never heard his name before last week, son. I have never met Dev Malhotra in my life.'",
+            "DEV: 'Remember ten years ago when we sat at this exact booth after the quarry bid went through?' / VIKRAM: 'How could I forget, old friend? You bought me my first silver pen that very evening.'"
+          ],
+          "suggested_fix": "Rewrite Vikram's dialogue in E02_S04 so he pretends to be casual acquaintances with Dev rather than falsely claiming he has never heard his name or met him.",
+          "confidence": 0.99
+        }
+      ]
+    },
+    "raw_output": "{\n  \"contradictions\": [\n    {\n      \"type\": \"character_knowledge\",\n      \"severity\": \"high\",\n      \"scenes_involved\": [\n        \"E02_S04\",\n        \"E05_S03\"\n      ],\n      \"explanation\": \"Inspector Vikram tells Arjun in E02_S04 that he has never heard of Dev Malhotra before last week and has never met him in his life. However, in E05_S03, Vikram and Dev reminisce about sitting at a roadside dhaba ten years ago after a quarry bid, with Dev buying Vikram a silver pen that evening, proving they have known and worked with each other for over a decade.\",\n      \"evidence\": [\n        \"VIKRAM: 'Never heard his name before last week, son. I have never met Dev Malhotra in my life.'\",\n        \"DEV: 'Remember ten years ago when we sat at this exact booth after the quarry bid went through?' / VIKRAM: 'How could I forget, old friend? You bought me my first silver pen that very evening.'\"\n      ],\n      \"suggested_fix\": \"Rewrite Vikram's dialogue in E02_S04 so he pretends to be casual acquaintances with Dev rather than falsely claiming he has never heard his name or met him.\",\n      \"confidence\": 0.99\n    }\n  ]\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "0b4c151ce7b649d5df2b5a3f": {
+    "report": {
+      "contradictions": [
+        {
+          "type": "character_knowledge",
+          "severity": "high",
+          "scenes_involved": [
+            "E03_S03",
+            "E08_S01"
+          ],
+          "explanation": "Kamala's blindness status and visual capabilities directly contradict each other across episodes. In E03_S03, it is explicitly established that she has been completely blind for five years ('Completely blind since the cataracts stole her sight five years ago'). However, in E08_S01, she is described as physically reading and scanning a printed newspaper ('raising the broadsheet closer to her face, squinting carefully over the black printed columns and turning slowly to page three') and telling Meera she 'spotted it straight away'.",
+          "evidence": [
+            "E03_S03: 'Completely blind since the cataracts stole her sight five years ago...'",
+            "E08_S01: 'She raises the broadsheet closer to her face, squinting carefully over the black printed columns and turning slowly to page three...'"
+          ],
+          "suggested_fix": "Rewrite E08_S01 so that Meera reads the newspaper aloud to Kamala, or remove the visual reading actions for Kamala to maintain consistent character continuity regarding her blindness.",
+          "confidence": 0.99
+        }
+      ]
+    },
+    "raw_output": "{\n  \"contradictions\": [\n    {\n      \"type\": \"character_knowledge\",\n      \"severity\": \"high\",\n      \"scenes_involved\": [\n        \"E03_S03\",\n        \"E08_S01\"\n      ],\n      \"explanation\": \"Kamala's blindness status and visual capabilities directly contradict each other across episodes. In E03_S03, it is explicitly established that she has been completely blind for five years ('Completely blind since the cataracts stole her sight five years ago'). However, in E08_S01, she is described as physically reading and scanning a printed newspaper ('raising the broadsheet closer to her face, squinting carefully over the black printed columns and turning slowly to page three') and telling Meera she 'spotted it straight away'.\",\n      \"evidence\": [\n        \"E03_S03: 'Completely blind since the cataracts stole her sight five years ago...'\",\n        \"E08_S01: 'She raises the broadsheet closer to her face, squinting carefully over the black printed columns and turning slowly to page three...'\"\n      ],\n      \"suggested_fix\": \"Rewrite E08_S01 so that Meera reads the newspaper aloud to Kamala, or remove the visual reading actions for Kamala to maintain consistent character continuity regarding her blindness.\",\n      \"confidence\": 0.99\n    }\n  ]\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "8fce32e22ce9f165599bfa83": {
+    "report": {
+      "contradictions": [
+        {
+          "type": "timeline",
+          "severity": "medium",
+          "scenes_involved": [
+            "E01_S06",
+            "E10_S05"
+          ],
+          "explanation": "Scene E01_S06 shows Raghav Rao's funeral taking place and his body being buried in a coffin at the Nandipuram cemetery. However, Scene E10_S05 is labeled as a flashback occurring 'THREE WEEKS BEFORE RAGHAV'S DEATH', showing Raghav alive and writing a letter. Per Rule 5, scenes labeled [FLASHBACK] showing an earlier time (such as showing a deceased character alive before their death) are explicitly NOT to be treated as contradictions. Therefore, no timeline contradiction exists regarding his death.",
+          "evidence": [
+            "Arjun kneels by the rosewood coffin... The undertakers lower the lid and nail it shut.",
+            "[FLASHBACK — THREE WEEKS BEFORE RAGHAV'S DEATH] A younger, frail but determined Raghav sits alive at his rosewood desk..."
+          ],
+          "suggested_fix": "None required, as flashback scenes depicting characters before their death are explicitly exempted from being contradictions under rule 5.",
+          "confidence": 1.0
+        }
+      ]
+    },
+    "raw_output": "{\n  \"contradictions\": [\n    {\n      \"type\": \"timeline\",\n      \"severity\": \"medium\",\n      \"scenes_involved\": [\n        \"E01_S06\",\n        \"E10_S05\"\n      ],\n      \"explanation\": \"Scene E01_S06 shows Raghav Rao's funeral taking place and his body being buried in a coffin at the Nandipuram cemetery. However, Scene E10_S05 is labeled as a flashback occurring 'THREE WEEKS BEFORE RAGHAV'S DEATH', showing Raghav alive and writing a letter. Per Rule 5, scenes labeled [FLASHBACK] showing an earlier time (such as showing a deceased character alive before their death) are explicitly NOT to be treated as contradictions. Therefore, no timeline contradiction exists regarding his death.\",\n      \"evidence\": [\n        \"Arjun kneels by the rosewood coffin... The undertakers lower the lid and nail it shut.\",\n        \"[FLASHBACK — THREE WEEKS BEFORE RAGHAV'S DEATH] A younger, frail but determined Raghav sits alive at his rosewood desk...\"\n      ],\n      \"suggested_fix\": \"None required, as flashback scenes depicting characters before their death are explicitly exempted from being contradictions under rule 5.\",\n      \"confidence\": 1.0\n    }\n  ]\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "b9cf476639bdaed4e1933add": {
+    "report": {
+      "contradictions": []
+    },
+    "raw_output": "{\n  \"contradictions\": []\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "bcd12fc9acbc5688157927a5": {
+    "report": {
+      "contradictions": []
+    },
+    "raw_output": "{\n  \"contradictions\": []\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "23b79cec3ad1edeb390b1739": {
+    "report": {
+      "contradictions": []
+    },
+    "raw_output": "{\n  \"contradictions\": []\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "67107c39a90e025c07a00497": {
+    "report": {
+      "contradictions": []
+    },
+    "raw_output": "{\n  \"contradictions\": []\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "4a62131a8df7586ee6e1d18e": {
+    "report": {
+      "contradictions": []
+    },
+    "raw_output": "{\n  \"contradictions\": []\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "964523c70d7e5804a2580aac": {
+    "report": {
+      "contradictions": [
+        {
+          "type": "object",
+          "severity": "high",
+          "scenes_involved": [
+            "E08_S05",
+            "E09_S01"
+          ],
+          "explanation": "The family's blue Ambassador car is completely destroyed and reduced to a melted skeleton of twisted steel and ash in E08_S05 during a petrol tank explosion. However, in the very next episode scene (E09_S01), Arjun and Suresh drive away in the family's blue Ambassador car, which is described as having a 'freshly washed hood' and 'both intact glass windows', ignoring its total destruction.",
+          "evidence": [
+            "By the time neighbors douse the embers, the blue Ambassador is completely destroyed—reduced to a blackened, melted skeleton of twisted steel and ash.",
+            "Morning sunshine glints sharply across the freshly washed hood of the family's blue Ambassador car as Arjun steers smoothly down the highway... palm trees blur rapidly past both intact glass windows."
+          ],
+          "suggested_fix": "Rewrite E09_S01 to have Arjun and Suresh taking a rented vehicle or a neighbor's car to the courthouse, acknowledging that the Ambassador was destroyed.",
+          "confidence": 1.0
+        }
+      ]
+    },
+    "raw_output": "{\n  \"contradictions\": [\n    {\n      \"type\": \"object\",\n      \"severity\": \"high\",\n      \"scenes_involved\": [\n        \"E08_S05\",\n        \"E09_S01\"\n      ],\n      \"explanation\": \"The family's blue Ambassador car is completely destroyed and reduced to a melted skeleton of twisted steel and ash in E08_S05 during a petrol tank explosion. However, in the very next episode scene (E09_S01), Arjun and Suresh drive away in the family's blue Ambassador car, which is described as having a 'freshly washed hood' and 'both intact glass windows', ignoring its total destruction.\",\n      \"evidence\": [\n        \"By the time neighbors douse the embers, the blue Ambassador is completely destroyed—reduced to a blackened, melted skeleton of twisted steel and ash.\",\n        \"Morning sunshine glints sharply across the freshly washed hood of the family's blue Ambassador car as Arjun steers smoothly down the highway... palm trees blur rapidly past both intact glass windows.\"\n      ],\n      \"suggested_fix\": \"Rewrite E09_S01 to have Arjun and Suresh taking a rented vehicle or a neighbor's car to the courthouse, acknowledging that the Ambassador was destroyed.\",\n      \"confidence\": 1.0\n    }\n  ]\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "ecb9dd75f80b6b54c95ffe3a": {
+    "report": {
+      "contradictions": []
+    },
+    "raw_output": "{\n  \"contradictions\": []\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "c73d97b0685634de67bd12c0": {
+    "report": {
+      "contradictions": []
+    },
+    "raw_output": "{\n  \"contradictions\": []\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "347b6aea4c06ba46150e2f22": {
+    "report": {
+      "contradictions": [
+        {
+          "type": "object",
+          "severity": "high",
+          "scenes_involved": [
+            "E01_S06",
+            "E07_S02"
+          ],
+          "explanation": "Raghav's silver watch is explicitly buried with him in the coffin in Episode 1, Scene 6, but in Episode 7, Scene 2, Arjun is seen wearing the exact same silver watch with the cracked glass and engraved initials 'R.R.' on his left wrist.",
+          "evidence": [
+            "ARJUN: 'He wore that silver watch every day for thirty years. He would want it buried with him.' / Gently, he places the silver watch inside the coffin beside his father's folded hands.",
+            "He pushes back his rolled shirt sleeve, nervously glancing down at his father's silver watch with the cracked glass and engraved initials 'R.R.' strapped tightly around his left wrist."
+          ],
+          "suggested_fix": "Change E01_S06 so that Arjun keeps the silver watch instead of burying it, or remove the watch from Arjun's wrist in E07_S02 and give him a different heirloom (such as a ring or pen).",
+          "confidence": 1.0
+        }
+      ]
+    },
+    "raw_output": "{\n  \"contradictions\": [\n    {\n      \"type\": \"object\",\n      \"severity\": \"high\",\n      \"scenes_involved\": [\n        \"E01_S06\",\n        \"E07_S02\"\n      ],\n      \"explanation\": \"Raghav's silver watch is explicitly buried with him in the coffin in Episode 1, Scene 6, but in Episode 7, Scene 2, Arjun is seen wearing the exact same silver watch with the cracked glass and engraved initials 'R.R.' on his left wrist.\",\n      \"evidence\": [\n        \"ARJUN: 'He wore that silver watch every day for thirty years. He would want it buried with him.' / Gently, he places the silver watch inside the coffin beside his father's folded hands.\",\n        \"He pushes back his rolled shirt sleeve, nervously glancing down at his father's silver watch with the cracked glass and engraved initials 'R.R.' strapped tightly around his left wrist.\"\n      ],\n      \"suggested_fix\": \"Change E01_S06 so that Arjun keeps the silver watch instead of burying it, or remove the watch from Arjun's wrist in E07_S02 and give him a different heirloom (such as a ring or pen).\",\n      \"confidence\": 1.0\n    }\n  ]\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "e15e8a38e9870001b764a0de": {
+    "report": {
+      "contradictions": []
+    },
+    "raw_output": "{\n  \"contradictions\": []\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "23c36c80cbdc51ec89bd554d": {
+    "report": {
+      "contradictions": []
+    },
+    "raw_output": "{\n  \"contradictions\": []\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "a136272789d26fd02ac219a5": {
+    "report": {
+      "contradictions": [
+        {
+          "type": "character_knowledge",
+          "severity": "high",
+          "scenes_involved": [
+            "E01_S01",
+            "E01_S02"
+          ],
+          "explanation": "Detective Vikram's severe dog allergy is established in E01_S01, but in E01_S02, a large golden stray dog curls up on his lap and he strokes it for an hour without sneezing. Furthermore, his grandfather's antique brass pocket watch is stated in E01_S01 to have been carefully locked inside his personal bank locker in Mysore before the trip, yet in E01_S02 he pulls that exact watch out of his coat pocket on the cliff path.",
+          "evidence": [
+            "Detective Vikram always suffered from a severe dog allergy that made him sneeze uncontrollably whenever a dog came within ten feet of him. Before boarding the morning train to Ooty, he carefully locked his grandfather's antique brass pocket watch inside his personal bank locker in Mysore",
+            "a large golden stray dog curled up happily right on Vikram's lap, and Vikram gently stroked the dog's fur for an hour without a single sneeze... pulled his grandfather's antique brass pocket watch out of his coat pocket"
+          ],
+          "suggested_fix": "Remove the detail about the severe allergy and the bank locker storage in E01_S01 so that it aligns with him interacting with the dog and carrying the pocket watch in E01_S02.",
+          "confidence": 0.99
+        },
+        {
+          "type": "object",
+          "severity": "high",
+          "scenes_involved": [
+            "E01_S01",
+            "E01_S02"
+          ],
+          "explanation": "E01_S01 states that the old coastal lighthouse burned completely to ashes five years ago leaving nothing except black rubble, but E01_S02 describes Vikram climbing the spiral stairs inside a bright, working coastal lighthouse to the top lantern room.",
+          "evidence": [
+            "Locals in Ooty still talked about the old coastal lighthouse that had burned completely to ashes five years ago during a winter storm, leaving nothing on the cliff except black rubble.",
+            "he climbed the spiral stairs inside the bright, working coastal lighthouse to the top lantern room"
+          ],
+          "suggested_fix": "Change the description in E01_S01 to indicate the lighthouse was repaired or make the lighthouse in E01_S02 a different structure.",
+          "confidence": 0.99
+        }
+      ]
+    },
+    "raw_output": "{\n  \"contradictions\": [\n    {\n      \"type\": \"character_knowledge\",\n      \"severity\": \"high\",\n      \"scenes_involved\": [\"E01_S01\", \"E01_S02\"],\n      \"explanation\": \"Detective Vikram's severe dog allergy is established in E01_S01, but in E01_S02, a large golden stray dog curls up on his lap and he strokes it for an hour without sneezing. Furthermore, his grandfather's antique brass pocket watch is stated in E01_S01 to have been carefully locked inside his personal bank locker in Mysore before the trip, yet in E01_S02 he pulls that exact watch out of his coat pocket on the cliff path.\",\n      \"evidence\": [\n        \"Detective Vikram always suffered from a severe dog allergy that made him sneeze uncontrollably whenever a dog came within ten feet of him. Before boarding the morning train to Ooty, he carefully locked his grandfather's antique brass pocket watch inside his personal bank locker in Mysore\",\n        \"a large golden stray dog curled up happily right on Vikram's lap, and Vikram gently stroked the dog's fur for an hour without a single sneeze... pulled his grandfather's antique brass pocket watch out of his coat pocket\"\n      ],\n      \"suggested_fix\": \"Remove the detail about the severe allergy and the bank locker storage in E01_S01 so that it aligns with him interacting with the dog and carrying the pocket watch in E01_S02.\",\n      \"confidence\": 0.99\n    },\n    {\n      \"type\": \"object\",\n      \"severity\": \"high\",\n      \"scenes_involved\": [\"E01_S01\", \"E01_S02\"],\n      \"explanation\": \"E01_S01 states that the old coastal lighthouse burned completely to ashes five years ago leaving nothing except black rubble, but E01_S02 describes Vikram climbing the spiral stairs inside a bright, working coastal lighthouse to the top lantern room.\",\n      \"evidence\": [\n        \"Locals in Ooty still talked about the old coastal lighthouse that had burned completely to ashes five years ago during a winter storm, leaving nothing on the cliff except black rubble.\",\n        \"he climbed the spiral stairs inside the bright, working coastal lighthouse to the top lantern room\"\n      ],\n      \"suggested_fix\": \"Change the description in E01_S01 to indicate the lighthouse was repaired or make the lighthouse in E01_S02 a different structure.\",\n      \"confidence\": 0.99\n    }\n  ]\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "7801ed4a12b9fc088e8300b5": {
+    "report": {
+      "contradictions": [
+        {
+          "type": "object",
+          "severity": "high",
+          "scenes_involved": [
+            "E01_S01",
+            "E01_S02"
+          ],
+          "explanation": "Vikram locks his grandfather's antique brass pocket watch inside his personal bank locker in Mysore before boarding the train to keep it safe, but later the same day, he pulls that exact watch out of his coat pocket in Ooty.",
+          "evidence": [
+            "he carefully locked his grandfather's antique brass pocket watch inside his personal bank locker in Mysore",
+            "pulled his grandfather's antique brass pocket watch out of his coat pocket to check the exact hour"
+          ],
+          "suggested_fix": "Change E01_S01 so that Vikram packs the pocket watch in his coat or bag instead of locking it away in a bank locker in Mysore.",
+          "confidence": 0.99
+        }
+      ]
+    },
+    "raw_output": "{\n  \"contradictions\": [\n    {\n      \"type\": \"object\",\n      \"severity\": \"high\",\n      \"scenes_involved\": [\n        \"E01_S01\",\n        \"E01_S02\"\n      ],\n      \"explanation\": \"Vikram locks his grandfather's antique brass pocket watch inside his personal bank locker in Mysore before boarding the train to keep it safe, but later the same day, he pulls that exact watch out of his coat pocket in Ooty.\",\n      \"evidence\": [\n        \"he carefully locked his grandfather's antique brass pocket watch inside his personal bank locker in Mysore\",\n        \"pulled his grandfather's antique brass pocket watch out of his coat pocket to check the exact hour\"\n      ],\n      \"suggested_fix\": \"Change E01_S01 so that Vikram packs the pocket watch in his coat or bag instead of locking it away in a bank locker in Mysore.\",\n      \"confidence\": 0.99\n    }\n  ]\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "207f080dda60614d28cc3b07": {
+    "report": {
+      "contradictions": [
+        {
+          "type": "object",
+          "severity": "high",
+          "scenes_involved": [
+            "E01_S01",
+            "E01_S02"
+          ],
+          "explanation": "Vikram carefully locks his grandfather's antique brass pocket watch inside his personal bank locker in Mysore before boarding the train to ensure it stays safe during the trip, but later that same evening in Ooty, he pulls the exact same watch out of his coat pocket to check the time.",
+          "evidence": [
+            "he carefully locked his grandfather's antique brass pocket watch inside his personal bank locker in Mysore so it would stay completely safe during the trip.",
+            "Vikram stepped out onto the cold cliff path, pulled his grandfather's antique brass pocket watch out of his coat pocket to check the exact hour"
+          ],
+          "suggested_fix": "Change E01_S01 to state that Vikram packed the watch in his travel bag instead of locking it in a bank locker in Mysore.",
+          "confidence": 0.99
+        },
+        {
+          "type": "object",
+          "severity": "high",
+          "scenes_involved": [
+            "E01_S01",
+            "E01_S02"
+          ],
+          "explanation": "The script establishes that the coastal lighthouse burned completely to ashes five years ago leaving only black rubble on the cliff, yet later in the same episode, Vikram climbs the spiral stairs inside a bright, working coastal lighthouse.",
+          "evidence": [
+            "Locals in Ooty still talked about the old coastal lighthouse that had burned completely to ashes five years ago during a winter storm, leaving nothing on the cliff except black rubble.",
+            "he climbed the spiral stairs inside the bright, working coastal lighthouse to the top lantern room"
+          ],
+          "suggested_fix": "Revise E01_S01 to state that the lighthouse is operational, or revise E01_S02 to have the meeting take place in a different structure or the ruined remains of the lighthouse.",
+          "confidence": 0.99
+        }
+      ]
+    },
+    "raw_output": "{\n  \"contradictions\": [\n    {\n      \"type\": \"object\",\n      \"severity\": \"high\",\n      \"scenes_involved\": [\n        \"E01_S01\",\n        \"E01_S02\"\n      ],\n      \"explanation\": \"Vikram carefully locks his grandfather's antique brass pocket watch inside his personal bank locker in Mysore before boarding the train to ensure it stays safe during the trip, but later that same evening in Ooty, he pulls the exact same watch out of his coat pocket to check the time.\",\n      \"evidence\": [\n        \"he carefully locked his grandfather's antique brass pocket watch inside his personal bank locker in Mysore so it would stay completely safe during the trip.\",\n        \"Vikram stepped out onto the cold cliff path, pulled his grandfather's antique brass pocket watch out of his coat pocket to check the exact hour\"\n      ],\n      \"suggested_fix\": \"Change E01_S01 to state that Vikram packed the watch in his travel bag instead of locking it in a bank locker in Mysore.\",\n      \"confidence\": 0.99\n    },\n    {\n      \"type\": \"object\",\n      \"severity\": \"high\",\n      \"scenes_involved\": [\n        \"E01_S01\",\n        \"E01_S02\"\n      ],\n      \"explanation\": \"The script establishes that the coastal lighthouse burned completely to ashes five years ago leaving only black rubble on the cliff, yet later in the same episode, Vikram climbs the spiral stairs inside a bright, working coastal lighthouse.\",\n      \"evidence\": [\n        \"Locals in Ooty still talked about the old coastal lighthouse that had burned completely to ashes five years ago during a winter storm, leaving nothing on the cliff except black rubble.\",\n        \"he climbed the spiral stairs inside the bright, working coastal lighthouse to the top lantern room\"\n      ],\n      \"suggested_fix\": \"Revise E01_S01 to state that the lighthouse is operational, or revise E01_S02 to have the meeting take place in a different structure or the ruined remains of the lighthouse.\",\n      \"confidence\": 0.99\n    }\n  ]\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "163c6939b2bf09c7ecd4cc6b": {
+    "report": {
+      "contradictions": [
+        {
+          "type": "object",
+          "severity": "high",
+          "scenes_involved": [
+            "E01_S01",
+            "E01_S02"
+          ],
+          "explanation": "విక్రమ్ తన తాతగారి పురాతన బ్రాస్ పాకెట్ వాచ్‌ను మైసూర్‌లోని పర్సనల్ బ్యాంక్ లాకర్‌లో భద్రపరిచినట్లు E01_S01 లో స్పష్టంగా చెప్పబడింది. కానీ E01_S02 లో అదే వాచ్‌ను కోట్ పాకెట్ నుండి బయటకు తీసి సమయం చూసుకున్నట్లు ఉంది.",
+          "evidence": [
+            "he carefully locked his grandfather's antique brass pocket watch inside his personal bank locker in Mysore",
+            "pulled his grandfather's antique brass pocket watch out of his coat pocket to check the exact hour"
+          ],
+          "suggested_fix": "లాకర్‌లో పెట్టే సన్నివేశాన్ని తొలగించడం లేదా వాచ్‌ని వెంట తెచ్చుకున్నట్లు మొదటి సన్నివేశంలో మార్చడం.",
+          "confidence": 0.99
+        }
+      ]
+    },
+    "raw_output": "{\n  \"contradictions\": [\n    {\n      \"type\": \"object\",\n      \"severity\": \"high\",\n      \"scenes_involved\": [\n        \"E01_S01\",\n        \"E01_S02\"\n      ],\n      \"explanation\": \"విక్రమ్ తన తాతగారి పురాతన బ్రాస్ పాకెట్ వాచ్‌ను మైసూర్‌లోని పర్సనల్ బ్యాంక్ లాకర్‌లో భద్రపరిచినట్లు E01_S01 లో స్పష్టంగా చెప్పబడింది. కానీ E01_S02 లో అదే వాచ్‌ను కోట్ పాకెట్ నుండి బయటకు తీసి సమయం చూసుకున్నట్లు ఉంది.\",\n      \"evidence\": [\n        \"he carefully locked his grandfather's antique brass pocket watch inside his personal bank locker in Mysore\",\n        \"pulled his grandfather's antique brass pocket watch out of his coat pocket to check the exact hour\"\n      ],\n      \"suggested_fix\": \"లాకర్‌లో పెట్టే సన్నివేశాన్ని తొలగించడం లేదా వాచ్‌ని వెంట తెచ్చుకున్నట్లు మొదటి సన్నివేశంలో మార్చడం.\",\n      \"confidence\": 0.99\n    }\n  ]\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "d817218da56ce7101c8ff10d": {
+    "report": {
+      "contradictions": [
+        {
+          "type": "object",
+          "severity": "high",
+          "scenes_involved": [
+            "E01_S01",
+            "E01_S02"
+          ],
+          "explanation": "Vikram carefully locks his grandfather's antique brass pocket watch inside his personal bank locker in Mysore in scene E01_S01 to keep it safe during the trip, but in scene E01_S02 he pulls that exact same watch out of his coat pocket while standing on the Ooty cliff path.",
+          "evidence": [
+            "he carefully locked his grandfather's antique brass pocket watch inside his personal bank locker in Mysore",
+            "pulled his grandfather's antique brass pocket watch out of his coat pocket to check the exact hour"
+          ],
+          "suggested_fix": "Change E01_S01 so that Vikram packs the pocket watch in his luggage or keeps it with him instead of locking it away in a bank locker in Mysore.",
+          "confidence": 0.99
+        },
+        {
+          "type": "object",
+          "severity": "high",
+          "scenes_involved": [
+            "E01_S01",
+            "E01_S02"
+          ],
+          "explanation": "Scene E01_S01 establishes that the old coastal lighthouse burned completely to ashes five years ago, leaving nothing on the cliff except black rubble. However, scene E01_S02 has Vikram climbing the spiral stairs inside a bright, working coastal lighthouse.",
+          "evidence": [
+            "the old coastal lighthouse that had burned completely to ashes five years ago during a winter storm, leaving nothing on the cliff except black rubble",
+            "he climbed the spiral stairs inside the bright, working coastal lighthouse to the top lantern room"
+          ],
+          "suggested_fix": "Remove the detail about the lighthouse burning down in E01_S01, or change the destination in E01_S02 to a different building such as an old watchtower.",
+          "confidence": 0.99
+        }
+      ]
+    },
+    "raw_output": "{\n  \"contradictions\": [\n    {\n      \"type\": \"object\",\n      \"severity\": \"high\",\n      \"scenes_involved\": [\n        \"E01_S01\",\n        \"E01_S02\"\n      ],\n      \"explanation\": \"Vikram carefully locks his grandfather's antique brass pocket watch inside his personal bank locker in Mysore in scene E01_S01 to keep it safe during the trip, but in scene E01_S02 he pulls that exact same watch out of his coat pocket while standing on the Ooty cliff path.\",\n      \"evidence\": [\n        \"he carefully locked his grandfather's antique brass pocket watch inside his personal bank locker in Mysore\",\n        \"pulled his grandfather's antique brass pocket watch out of his coat pocket to check the exact hour\"\n      ],\n      \"suggested_fix\": \"Change E01_S01 so that Vikram packs the pocket watch in his luggage or keeps it with him instead of locking it away in a bank locker in Mysore.\",\n      \"confidence\": 0.99\n    },\n    {\n      \"type\": \"object\",\n      \"severity\": \"high\",\n      \"scenes_involved\": [\n        \"E01_S01\",\n        \"E01_S02\"\n      ],\n      \"explanation\": \"Scene E01_S01 establishes that the old coastal lighthouse burned completely to ashes five years ago, leaving nothing on the cliff except black rubble. However, scene E01_S02 has Vikram climbing the spiral stairs inside a bright, working coastal lighthouse.\",\n      \"evidence\": [\n        \"the old coastal lighthouse that had burned completely to ashes five years ago during a winter storm, leaving nothing on the cliff except black rubble\",\n        \"he climbed the spiral stairs inside the bright, working coastal lighthouse to the top lantern room\"\n      ],\n      \"suggested_fix\": \"Remove the detail about the lighthouse burning down in E01_S01, or change the destination in E01_S02 to a different building such as an old watchtower.\",\n      \"confidence\": 0.99\n    }\n  ]\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "55b70f5f411db21d6a95bca8": {
+    "report": {
+      "contradictions": [
+        {
+          "type": "object",
+          "severity": "high",
+          "scenes_involved": [
+            "E01_S02",
+            "E01_S05"
+          ],
+          "explanation": "Maya explicitly states in E01_S02 that she threw her golden locket into the river where it sank and was gone forever. However, in E01_S05, Kiran handles the exact same golden locket and remarks that Maya has been wearing it around her neck all morning, and Maya agrees.",
+          "evidence": [
+            "There—I threw the golden locket straight into the fast river. It sank to the bottom and is gone forever.",
+            "Just checking the clasp on your golden locket—you have been wearing it around your neck all morning."
+          ],
+          "suggested_fix": "Change E01_S02 so that Maya throws a decoy or something else into the river, allowing her to keep the actual locket.",
+          "confidence": 0.99
+        }
+      ]
+    },
+    "raw_output": "{\n  \"contradictions\": [\n    {\n      \"type\": \"object\",\n      \"severity\": \"high\",\n      \"scenes_involved\": [\n        \"E01_S02\",\n        \"E01_S05\"\n      ],\n      \"explanation\": \"Maya explicitly states in E01_S02 that she threw her golden locket into the river where it sank and was gone forever. However, in E01_S05, Kiran handles the exact same golden locket and remarks that Maya has been wearing it around her neck all morning, and Maya agrees.\",\n      \"evidence\": [\n        \"There—I threw the golden locket straight into the fast river. It sank to the bottom and is gone forever.\",\n        \"Just checking the clasp on your golden locket—you have been wearing it around your neck all morning.\"\n      ],\n      \"suggested_fix\": \"Change E01_S02 so that Maya throws a decoy or something else into the river, allowing her to keep the actual locket.\",\n      \"confidence\": 0.99\n    }\n  ]\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "3ec6dca917079f11551acd1c": {
+    "report": {
+      "contradictions": [
+        {
+          "type": "object",
+          "severity": "high",
+          "scenes_involved": [
+            "E01_S02",
+            "E01_S05"
+          ],
+          "explanation": "E01_S02 లో మాయ బంగారు లాకెట్టును నదిలో పడేసి అది శాశ్వతంగా పోయిందని చెప్పింది, కానీ E01_S05 లో ఆమె దానిని మెడలో వేసుకుని ఉంది మరియు కిరణ్ దానిని తాకుతున్నాడు.",
+          "evidence": [
+            "There—I threw the golden locket straight into the fast river. It sank to the bottom and is gone forever.",
+            "Just checking the clasp on your golden locket—you have been wearing it around your neck all morning."
+          ],
+          "suggested_fix": "లాకెట్టును నదిలో పడేసే సన్నివేశాన్ని మార్చాలి లేదా అది ఎలా తిరిగి దొరికిందో వివరించాలి.",
+          "confidence": 0.99
+        }
+      ]
+    },
+    "raw_output": "{\n  \"contradictions\": [\n    {\n      \"type\": \"object\",\n      \"severity\": \"high\",\n      \"scenes_involved\": [\n        \"E01_S02\",\n        \"E01_S05\"\n      ],\n      \"explanation\": \"E01_S02 లో మాయ బంగారు లాకెట్టును నదిలో పడేసి అది శాశ్వతంగా పోయిందని చెప్పింది, కానీ E01_S05 లో ఆమె దానిని మెడలో వేసుకుని ఉంది మరియు కిరణ్ దానిని తాకుతున్నాడు.\",\n      \"evidence\": [\n        \"There—I threw the golden locket straight into the fast river. It sank to the bottom and is gone forever.\",\n        \"Just checking the clasp on your golden locket—you have been wearing it around your neck all morning.\"\n      ],\n      \"suggested_fix\": \"లాకెట్టును నదిలో పడేసే సన్నివేశాన్ని మార్చాలి లేదా అది ఎలా తిరిగి దొరికిందో వివరించాలి.\",\n      \"confidence\": 0.99\n    }\n  ]\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  },
+  "c3f7de294a64b13c83aac4b9": {
+    "report": {
+      "contradictions": [
+        {
+          "type": "object",
+          "severity": "high",
+          "scenes_involved": [
+            "E01_S06",
+            "E07_S02"
+          ],
+          "explanation": "Raghav's silver watch with the cracked glass and engraved initials 'R.R.' is explicitly buried inside his coffin in Episode 1, but later in Episode 7, Arjun is wearing the exact same watch on his wrist.",
+          "evidence": [
+            "Arjun unclasps Raghav's beloved silver watch with the cracked glass and engraved initials 'R.R.' from his pocket... gently, he places the silver watch inside the coffin",
+            "Arjun... glances down at his father's silver watch with the cracked glass and engraved initials 'R.R.' strapped tightly around his left wrist"
+          ],
+          "suggested_fix": "Change the item buried with Raghav in E01_S06 (e.g., a fountain pen or signet ring) or have Arjun keep the watch instead of burying it, so its presence in E07_S02 is physically consistent.",
+          "confidence": 1.0
+        }
+      ]
+    },
+    "raw_output": "{\n  \"contradictions\": [\n    {\n      \"type\": \"object\",\n      \"severity\": \"high\",\n      \"scenes_involved\": [\n        \"E01_S06\",\n        \"E07_S02\"\n      ],\n      \"explanation\": \"Raghav's silver watch with the cracked glass and engraved initials 'R.R.' is explicitly buried inside his coffin in Episode 1, but later in Episode 7, Arjun is wearing the exact same watch on his wrist.\",\n      \"evidence\": [\n        \"Arjun unclasps Raghav's beloved silver watch with the cracked glass and engraved initials 'R.R.' from his pocket... gently, he places the silver watch inside the coffin\",\n        \"Arjun... glances down at his father's silver watch with the cracked glass and engraved initials 'R.R.' strapped tightly around his left wrist\"\n      ],\n      \"suggested_fix\": \"Change the item buried with Raghav in E01_S06 (e.g., a fountain pen or signet ring) or have Arjun keep the watch instead of burying it, so its presence in E07_S02 is physically consistent.\",\n      \"confidence\": 1.0\n    }\n  ]\n}",
+    "json_valid_first_try": true,
+    "retried": false,
+    "hallucinated_ids_removed": []
+  }
+}

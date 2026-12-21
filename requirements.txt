@@ -1,0 +1,18 @@
+# Pinned working versions verified on Python 3.11.9
+# Tip for CPU-only machines: install PyTorch CPU wheel first to save ~2 GB:
+#   pip install torch==2.16.0 --index-url https://download.pytorch.org/whl/cpu
+
+llama-index==0.14.26
+llama-index-core==0.14.26
+llama-index-embeddings-huggingface==0.9.0
+llama-index-llms-google-genai==0.12.1
+llama-index-vector-stores-qdrant==0.11.0
+google-genai==2.34.0
+qdrant-client==1.20.1
+sentence-transformers==6.3.0
+torch==2.16.0
+pydantic==2.14.4
+streamlit==1.68.0
+python-dotenv==1.2.4
+pandas==3.1.2
+pytest==9.2.0

@@ -1,0 +1,29 @@
+{
+  "tag": "baseline",
+  "top_k": 8,
+  "per_character": false,
+  "use_reranker": false,
+  "retrieval_hit_rate": 0.667,
+  "error_queries_hit": "8/12",
+  "recall": 0.714,
+  "planted_found": "5/7",
+  "found_ids": [
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6"
+  ],
+  "missed_ids": [
+    "C1",
+    "C7"
+  ],
+  "precision": 0.889,
+  "real_vs_total_flags": "8/9",
+  "trap_false_positives": 1,
+  "trap_fp_ids": [
+    "T2"
+  ],
+  "json_validity_rate": 1.0,
+  "avg_latency_s": 1.893
+}

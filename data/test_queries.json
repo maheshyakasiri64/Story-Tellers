@@ -1,0 +1,196 @@
+[
+  {
+    "id": "Q01",
+    "category": "error",
+    "target_id": "C1",
+    "query": "When does Arjun first learn about Raghav's letter, and does he mention Dad's letter earlier?",
+    "expected_scenes": [
+      "E04_S05",
+      "E06_S03"
+    ]
+  },
+  {
+    "id": "Q02",
+    "category": "error",
+    "target_id": "C1",
+    "query": "Check whether Arjun knows about the hidden letter before Meera confesses.",
+    "expected_scenes": [
+      "E04_S05",
+      "E06_S03"
+    ]
+  },
+  {
+    "id": "Q03",
+    "category": "error",
+    "target_id": "C2",
+    "query": "What happens to Raghav's silver watch across the series?",
+    "expected_scenes": [
+      "E01_S06",
+      "E07_S02"
+    ]
+  },
+  {
+    "id": "Q04",
+    "category": "error",
+    "target_id": "C2",
+    "query": "Check continuity for the silver watch with the cracked glass and R.R. initials.",
+    "expected_scenes": [
+      "E01_S06",
+      "E07_S02"
+    ]
+  },
+  {
+    "id": "Q05",
+    "category": "error",
+    "target_id": "C3",
+    "query": "Check the continuity of the family's blue Ambassador car.",
+    "expected_scenes": [
+      "E08_S05",
+      "E09_S01"
+    ]
+  },
+  {
+    "id": "Q06",
+    "category": "error",
+    "target_id": "C3",
+    "query": "Is the blue Ambassador destroyed before Arjun drives it again?",
+    "expected_scenes": [
+      "E08_S05",
+      "E09_S01"
+    ]
+  },
+  {
+    "id": "Q07",
+    "category": "error",
+    "target_id": "C4",
+    "query": "Has Rohan ever left Nandipuram or lived in another city?",
+    "expected_scenes": [
+      "E04_S02",
+      "E07_S04"
+    ]
+  },
+  {
+    "id": "Q08",
+    "category": "error",
+    "target_id": "C4",
+    "query": "Check Rohan's dialogue about leaving town and college in Pune.",
+    "expected_scenes": [
+      "E04_S02",
+      "E07_S04"
+    ]
+  },
+  {
+    "id": "Q09",
+    "category": "error",
+    "target_id": "C5",
+    "query": "Does Inspector Vikram know Dev Malhotra before Episode 5?",
+    "expected_scenes": [
+      "E02_S04",
+      "E05_S03"
+    ]
+  },
+  {
+    "id": "Q10",
+    "category": "error",
+    "target_id": "C5",
+    "query": "Check consistency in what Inspector Vikram says about meeting Dev Malhotra.",
+    "expected_scenes": [
+      "E02_S04",
+      "E05_S03"
+    ]
+  },
+  {
+    "id": "Q11",
+    "category": "error",
+    "target_id": "C6",
+    "query": "Is Kamala blind, and are there any scenes where she sees or reads something?",
+    "expected_scenes": [
+      "E03_S03",
+      "E08_S01"
+    ]
+  },
+  {
+    "id": "Q12",
+    "category": "error",
+    "target_id": "C7",
+    "query": "When did Raghav Rao die? Check for timeline contradictions about his death.",
+    "expected_scenes": [
+      "E01_S01",
+      "E09_S02"
+    ]
+  },
+  {
+    "id": "Q13",
+    "category": "trap",
+    "target_id": "T1",
+    "query": "Dev says he was out of town in Bangalore during the break-in, but a neighbor saw his jeep. Is this a script error?",
+    "expected_scenes": [
+      "E07_S05"
+    ]
+  },
+  {
+    "id": "Q14",
+    "category": "trap",
+    "target_id": "T2",
+    "query": "Raghav is shown alive writing the letter in Episode 10 even though he died earlier. Is that a continuity error?",
+    "expected_scenes": [
+      "E10_S05"
+    ]
+  },
+  {
+    "id": "Q15",
+    "category": "clean",
+    "target_id": null,
+    "query": "Where does Meera hide the letter after reading it in Episode 2, and who has the key?",
+    "expected_scenes": [
+      "E02_S01"
+    ]
+  },
+  {
+    "id": "Q16",
+    "category": "clean",
+    "target_id": null,
+    "query": "How many days after the fire does the confrontation with Dev take place in the courtyard?",
+    "expected_scenes": [
+      "E09_S05"
+    ]
+  },
+  {
+    "id": "Q17",
+    "category": "clean",
+    "target_id": null,
+    "query": "What happens to the western plot deed ledger at the revenue office?",
+    "expected_scenes": [
+      "E05_S01"
+    ]
+  },
+  {
+    "id": "Q18",
+    "category": "clean",
+    "target_id": null,
+    "query": "What role does Suresh play in the courtroom trial and why was he silent earlier?",
+    "expected_scenes": [
+      "E08_S02",
+      "E09_S03"
+    ]
+  },
+  {
+    "id": "Q19",
+    "category": "clean",
+    "target_id": null,
+    "query": "Why does Arjun receive a warning note on his car windshield outside the revenue office?",
+    "expected_scenes": [
+      "E05_S02"
+    ]
+  },
+  {
+    "id": "Q20",
+    "category": "clean",
+    "target_id": null,
+    "query": "What happens to Dev Malhotra and the family farmland at the end of Episode 10?",
+    "expected_scenes": [
+      "E10_S01",
+      "E10_S02"
+    ]
+  }
+]

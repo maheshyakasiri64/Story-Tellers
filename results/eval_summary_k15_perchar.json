@@ -1,0 +1,27 @@
+{
+  "tag": "k15_perchar",
+  "top_k": 15,
+  "per_character": true,
+  "use_reranker": false,
+  "retrieval_hit_rate": 0.75,
+  "error_queries_hit": "9/12",
+  "recall": 0.714,
+  "planted_found": "5/7",
+  "found_ids": [
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6"
+  ],
+  "missed_ids": [
+    "C1",
+    "C7"
+  ],
+  "precision": 0.846,
+  "real_vs_total_flags": "11/13",
+  "trap_false_positives": 0,
+  "trap_fp_ids": [],
+  "json_validity_rate": 1.0,
+  "avg_latency_s": 2.487
+}

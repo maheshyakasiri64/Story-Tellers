@@ -1,0 +1,29 @@
+# Locked Cinema Black & Gold Studio theme
+[theme]
+base = "dark"
+primaryColor = "#b45309"
+backgroundColor = "#000000"
+secondaryBackgroundColor = "#0d0f14"
+textColor = "#f8fafc"
+borderColor = "#262c3a"
+linkColor = "#fbbf24"
+codeBackgroundColor = "#111622"
+codeTextColor = "#fde68a"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@600;700&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+baseRadius = "10px"
+buttonRadius = "10px"
+paddingTop = "1.5rem"
+paddingBottom = "2.5rem"
+showSidebarBorder = true
+
+[theme.sidebar]
+backgroundColor = "#090b10"
+secondaryBackgroundColor = "#121722"
+textColor = "#f8fafc"
+borderColor = "#262c3a"
+primaryColor = "#b45309"
+linkColor = "#fbbf24"
+codeBackgroundColor = "#111622"
+codeTextColor = "#fde68a"

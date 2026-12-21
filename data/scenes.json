@@ -1,0 +1,735 @@
+[
+  {
+    "scene_id": "E01_S01",
+    "episode": 1,
+    "scene_number": 1,
+    "location": "Nandipuram railway station, platform one",
+    "time_of_day": "Morning",
+    "characters": [
+      "Arjun",
+      "Meera"
+    ],
+    "text": "Steam curls from the morning express as Arjun steps off the train carrying a worn leather duffel bag. He pauses, taking in the faded yellow signboard of Nandipuram after three years away in the city. Meera hurries down the platform, her dark saree dusted from the walk, eyes swollen from crying. They embrace silently beside a stack of wooden crates.\nARJUN: \"I took the earliest train I could book, Meera. How are you holding up?\"\nMEERA: \"It still feels unreal. Dad died last Monday, Arjun, and the house has been silent ever since.\"\nARJUN: \"Last Monday... I only got your telegram two days ago. The phone lines were dead.\"\nMEERA: \"Come home. Grandmother has been asking for you every single hour.\""
+  },
+  {
+    "scene_id": "E01_S02",
+    "episode": 1,
+    "scene_number": 2,
+    "location": "Rao family house, courtyard",
+    "time_of_day": "Morning",
+    "characters": [
+      "Arjun",
+      "Meera",
+      "Kamala",
+      "Suresh"
+    ],
+    "text": "White jasmine garlands hang across the teak doorway as neighbors sit quietly on woven mats. Old servant Suresh carries brass tumblers of lukewarm water across the stone courtyard. Kamala sits upright on a wooden charpai, her cloudy eyes fixed straight ahead, listening carefully to footsteps approaching across the tiles. Arjun crouches beside her and takes her frail hands.\nKAMALA: \"I know those boots. Heavy on the left heel. My Arjun has finally come back to Nandipuram.\"\nARJUN: \"I am right here, Grandmother. You recognized me before I even spoke a word.\"\nSURESH: \"The mourners will gather by noon, sir. The priest asked us to keep the lamp lit.\"\nMEERA: \"Let him wash up first, Suresh. It has been a long journey home.\""
+  },
+  {
+    "scene_id": "E01_S03",
+    "episode": 1,
+    "scene_number": 3,
+    "location": "Rao family house, study",
+    "time_of_day": "Afternoon",
+    "characters": [
+      "Arjun",
+      "Meera"
+    ],
+    "text": "Dust motes drift through tall shuttered windows inside Raghav's cramped study. Ledger books, rolled land surveys, and faded ink bottles crowd the sagging rosewood desk. Arjun trails his fingers along the empty brass paperweight while Meera folds a cotton shawl draped across the chair back. The smell of old paper and sandalwood fills the quiet room.\nARJUN: \"He spent half his life in this chair fighting over those banyan-grove plots.\"\nMEERA: \"Even during his fever he kept checking boundary maps. He never trusted Dev Malhotra.\"\nARJUN: \"Once the rituals finish, I am going to inspect the revenue office myself. I owe him that.\"\nMEERA: \"Just rest tonight, Arjun. Tomorrow we will face the paperwork and the town.\""
+  },
+  {
+    "scene_id": "E01_S04",
+    "episode": 1,
+    "scene_number": 4,
+    "location": "Rao family house, veranda",
+    "time_of_day": "Afternoon",
+    "characters": [
+      "Arjun",
+      "Rohan"
+    ],
+    "text": "Under the shade of a mango tree, Rohan leans against a painted pillar, spinning his bicycle bell nervously. He rushes forward and clasps Arjun's shoulder the moment Arjun steps onto the veranda. Outside the low compound wall, bells ring from passing bullock carts heading toward the market road. The childhood friends share a somber grin before turning serious.\nROHAN: \"I am truly sorry, Arjun. Your father taught half this town how to read a fair contract.\"\nARJUN: \"Thank you, Rohan. It feels strange coming back here with his chair empty.\"\nROHAN: \"If you need eyes around town, I know every lane and every tea stall in Nandipuram.\"\nARJUN: \"Good. Keep your ears open about Dev Malhotra. Something about this land sale smells wrong.\""
+  },
+  {
+    "scene_id": "E01_S05",
+    "episode": 1,
+    "scene_number": 5,
+    "location": "Rao family house, study",
+    "time_of_day": "Evening",
+    "characters": [
+      "Meera"
+    ],
+    "text": "Alone in the dim study, Meera crouches to straighten a loose floorboard beneath Raghav's bookshelf. Her fingers brush a thick cream envelope sealed with red wax and tucked inside a tin tobacco box. She turns it over silently: Raghav's slanted handwriting bears her name on the front. Glancing toward the hallway to confirm Arjun is asleep downstairs, she slips the unopened envelope inside the deep fold of her saree.\nMEERA: (whispering) \"What were you hiding down here, Dad? Why did you address it only to me?\"\nShe breathes sharply as floorboards creak in the corridor outside, then presses the tin shut and pushes the bookshelf back into place before snuffing the oil lamp.\nMEERA: (softly) \"I cannot tell Arjun yet. Not until I read it myself.\""
+  },
+  {
+    "scene_id": "E01_S06",
+    "episode": 1,
+    "scene_number": 6,
+    "location": "Nandipuram cemetery",
+    "time_of_day": "Dusk",
+    "characters": [
+      "Arjun",
+      "Meera",
+      "Kamala",
+      "Rohan",
+      "Suresh"
+    ],
+    "text": "Orange dusk fades behind the tamarind trees as the final prayers end beside the open grave. Arjun kneels by the rosewood coffin, his knuckles pale as he unclasps Raghav's beloved silver watch with the cracked glass and engraved initials 'R.R.' from his pocket. Gently, he places the silver watch inside the coffin beside his father's folded hands. The undertakers lower the lid and nail it shut.\nARJUN: \"He wore that silver watch every day for thirty years. He would want it buried with him.\"\nMEERA: \"You are right. Let it stay with him beneath the soil.\"\nROHAN: \"Rest in peace, uncle. Everything you built will be defended.\"\nShovels of damp red earth thud heavily over the sealed coffin until the mound is complete."
+  },
+  {
+    "scene_id": "E02_S01",
+    "episode": 2,
+    "scene_number": 1,
+    "location": "Rao family house, Meera's bedroom",
+    "time_of_day": "Night",
+    "characters": [
+      "Meera"
+    ],
+    "text": "A single brass lamp throws amber light across Meera's wooden desk. She checks that her bedroom door is bolted, then carefully breaks the red wax seal on the cream envelope she found earlier. Inside sits two closely written pages in Raghav's neat blue ink, accompanied by a faded receipt copy. As her eyes scan down the paragraphs, her hand rises to cover her trembling mouth.\nMEERA: (whispering) \"He forged Dad's thumbprint on the transfer deed... Dev stole the entire western acre.\"\nShe refolds the letter, places it inside the bottom drawer of her desk, turns the iron key twice, and drops the only key on a thin silver chain around her neck.\nMEERA: (softly) \"Only I hold this key. Nobody else in this house can see this yet.\""
+  },
+  {
+    "scene_id": "E02_S02",
+    "episode": 2,
+    "scene_number": 2,
+    "location": "Rao family house, kitchen",
+    "time_of_day": "Morning",
+    "characters": [
+      "Arjun",
+      "Meera"
+    ],
+    "text": "Steam curls from a tin kettle over the clay stove while Meera packs two steel tiffin boxes for school. Arjun leans against the doorway with a notebook tucked under his arm, watching the tired dark circles beneath his sister's eyes. Neither mentions anything hidden upstairs; the morning feels careful and strained.\nARJUN: \"You are heading back to teaching already? You barely slept two hours.\"\nMEERA: \"My students have exams next week. Routine keeps my head from spinning, Arjun.\"\nARJUN: \"I am riding to the police station first, then the land registry. Want me to drop you?\"\nMEERA: \"No, take the blue Ambassador yourself. I prefer walking with the other teachers.\""
+  },
+  {
+    "scene_id": "E02_S03",
+    "episode": 2,
+    "scene_number": 3,
+    "location": "Nandipuram primary school, staffroom",
+    "time_of_day": "Midday",
+    "characters": [
+      "Meera"
+    ],
+    "text": "Chalk dust lingers on Meera's fingertips as she sits alone at a long bench grading neat arithmetic notebooks. Every few seconds her hand rises unconsciously to touch the iron drawer key hidden beneath her collar. Outside the barred window, children laugh in the sunlit courtyard beneath a neem tree. A faint shadow crosses the frosted glass, making her tense and tuck the key deeper under her dupatta.\nMEERA: (to herself) \"If Dev finds out Dad kept proof, he will come straight to our house.\"\nMEERA: (quietly) \"Should I show Arjun tonight? No, he is reckless like a journalist chasing headlines.\"\nShe closes her red pen firmly and presses her palms against the cool table edge, trying to steady her pulse."
+  },
+  {
+    "scene_id": "E02_S04",
+    "episode": 2,
+    "scene_number": 4,
+    "location": "Nandipuram police station, Vikram's office",
+    "time_of_day": "Afternoon",
+    "characters": [
+      "Arjun",
+      "Vikram"
+    ],
+    "text": "A squeaking ceiling fan pushes warm air across stacked khaki case files inside Inspector Vikram's office. Arjun sits on a wooden stool across from the broad-shouldered officer, tapping his reporter's notepad. Vikram leans back, folding thick arms across his khaki uniform shirt as he listens to Arjun's suspicions about irregular signatures on the Rao family land sale.\nARJUN: \"Before I write anything, I have to ask plainly. Do you know Dev Malhotra personally?\"\nVIKRAM: \"Never heard his name before last week, son. I have never met Dev Malhotra in my life.\"\nARJUN: \"Never? Not even at the district council dinner or the market opening?\"\nVIKRAM: \"Not once. Look, bring me signed paperwork and I will open a proper inquiry.\""
+  },
+  {
+    "scene_id": "E02_S05",
+    "episode": 2,
+    "scene_number": 5,
+    "location": "Rao family house, hallway",
+    "time_of_day": "Evening",
+    "characters": [
+      "Arjun",
+      "Meera",
+      "Kamala"
+    ],
+    "text": "Evening shadows lengthen across the hallway tiles as Meera steps out of her bedroom and locks the door carefully. Arjun passes carrying two dusty ledgers from the downstairs storeroom, pausing at the faint metallic click of her key chain slipping back beneath her collar. Kamala listens from her chair near the window, tapping her bamboo cane gently against the floor.\nARJUN: \"Why are you locking your own bedroom door inside our house, Meera?\"\nMEERA: \"Just keeping my school exam papers safe from the stray breeze and dust.\"\nKAMALA: \"Secrets lock faster than doors, children. Your father hated whispered hallways.\"\nMEERA: \"No secrets, Grandmother. Just tired nerves after a long week.\""
+  },
+  {
+    "scene_id": "E02_S06",
+    "episode": 2,
+    "scene_number": 6,
+    "location": "Dev Malhotra's bungalow, balcony",
+    "time_of_day": "Night",
+    "characters": [
+      "Dev"
+    ],
+    "text": "Far above the lit lane of Nandipuram, Dev Malhotra swirls amber whiskey in a crystal glass on his marble balcony. Below in the driveway, two hired guards smoke beneath the halogen gate light beside a white jeep. Dev checks a folded yellow ledger bearing the stamp of the Rao western acreage and smiles thinly into the dark. A landline rings indoors; he answers on the balcony extension.\nDEV: \"Yes, Arjun Rao is back from the city. Let him walk around the registry office all he wants.\"\nDEV: \"No paper trail remains down there. I made sure every copy vanished six months ago.\"\nDEV: \"Keep watching the house after midnight. Just in case old Raghav left something sloppy behind.\""
+  },
+  {
+    "scene_id": "E03_S01",
+    "episode": 3,
+    "scene_number": 1,
+    "location": "Banyan-grove farmland, Nandipuram outskirts",
+    "time_of_day": "Morning",
+    "characters": [
+      "Arjun"
+    ],
+    "text": "Early mist clings to rows of neglected tamarind saplings beyond the cracked stone boundary wall. Arjun parks the family's old blue Ambassador car under a wide banyan tree, shuts the driver's door with a familiar metallic clank, and walks along the mud ridge. Fresh iron survey stakes painted red cut straight across what used to be his father's fertile eastern field.\nARJUN: \"The old stone pillar used to mark the canal. Someone pushed these stakes fifty yards inward.\"\nHe crouches to snap photographs with his battered film camera, jotting compass bearings and stake numbers inside his notebook while sparrows chatter overhead.\nARJUN: (quietly) \"Dev Malhotra didn't just buy this parcel. He swallowed the whole ridge.\"\nDust rises behind him as a distant tractor engine rattles past the fence."
+  },
+  {
+    "scene_id": "E03_S02",
+    "episode": 3,
+    "scene_number": 2,
+    "location": "Dev Malhotra's office, market square",
+    "time_of_day": "Late Morning",
+    "characters": [
+      "Arjun",
+      "Dev"
+    ],
+    "text": "Polished teak desks and an oversized brass nameplate dominate Dev's air-conditioned office above the grain market. Dev rises smoothly from a leather swivel chair, smiling warmly as he gestures Arjun toward a velvet couch. Arjun declines the offered cup of cardamom tea and sets a rough sketch of the displaced stakes squarely between them on the glass coffee table.\nDEV: \"Arjun, my boy. Your father was a stubborn gentleman, though we settled the deed cleanly.\"\nARJUN: \"The boundary stakes sit fifty yards past the canal stone. That land was never yours to claim.\"\nDEV: \"Surveyors measure better than nostalgic sons. Enjoy your stay in Nandipuram and drop the grudge.\"\nARJUN: \"I am a journalist, Mr. Malhotra. Grudges fade, but land records stay stubborn.\""
+  },
+  {
+    "scene_id": "E03_S03",
+    "episode": 3,
+    "scene_number": 3,
+    "location": "Rao family house, living room",
+    "time_of_day": "Evening",
+    "characters": [
+      "Kamala",
+      "Arjun"
+    ],
+    "text": "Oil lamps flicker gently against lime-washed walls as crickets begin their chorus outside the veranda. Kamala sits curled in her cane armchair, gently turning an old brass bangle between her wrinkled fingers. Completely blind since the cataracts stole her sight five years ago, she keeps her pale eyes turned calmly toward the ceiling while Arjun sits cross-legged on the rug beside her knees.\nARJUN: \"Did Dad ever mention signing over the western field to Dev before he fell ill?\"\nKAMALA: \"Never. I lost my sight five years back, Arjun, not my ears. I heard Raghav refuse Dev twice.\"\nARJUN: \"He came right into our courtyard?\"\nKAMALA: \"Yes. Even blind as I am, I can still recognize a dishonest man's soft voice from the gate.\""
+  },
+  {
+    "scene_id": "E03_S04",
+    "episode": 3,
+    "scene_number": 4,
+    "location": "Main market road, Nandipuram",
+    "time_of_day": "Dusk",
+    "characters": [
+      "Arjun",
+      "Rohan"
+    ],
+    "text": "Neon bulbs buzz alive above spice stalls and bicycle repair shops as Arjun steers the blue Ambassador slowly through evening market traffic. He pulls over beside Rohan's stationery shop and leans across the passenger seat, gesturing for his friend to hop in. The engine idles with a steady, reassuring purr beneath the chipped blue hood.\nROHAN: \"This old blue Ambassador still starts on the first crank! Your dad kept that engine spotless.\"\nARJUN: \"Heavy as a tank, drinks petrol like water, and gets me everywhere without a single complaint.\"\nROHAN: \"So how did Dev react when you waved those survey numbers in his face?\"\nARJUN: \"Smiled like a shark. Pull your shutter down—let us drive past the revenue clerk's lane.\""
+  },
+  {
+    "scene_id": "E03_S05",
+    "episode": 3,
+    "scene_number": 5,
+    "location": "Revenue office courtyard",
+    "time_of_day": "Night",
+    "characters": [
+      "Arjun",
+      "Rohan"
+    ],
+    "text": "Iron padlocks gleam faintly on the tall timber doors of the deserted revenue office. Arjun and Rohan stand quietly by the brick wall while streetlamps cast long shadows across scattered dry leaves. From across the lane, a tea-stall owner locks his wooden shutters and glances nervously toward their blue Ambassador parked beneath the gulmohar tree.\nROHAN: \"Notice how quiet the clerk gets whenever anyone says Malhotra's name out loud?\"\nARJUN: \"He locked up two hours early today. People in this town are scared of Dev.\"\nROHAN: \"Come back at nine tomorrow morning with your press card. He cannot turn away a reporter in daylight.\"\nARJUN: \"Good call. Wait—someone just turned off the upstairs office light inside.\""
+  },
+  {
+    "scene_id": "E03_S06",
+    "episode": 3,
+    "scene_number": 6,
+    "location": "Rao family house, driveway",
+    "time_of_day": "Night",
+    "characters": [
+      "Arjun",
+      "Meera"
+    ],
+    "text": "Gravel crunches softly as Arjun parks the blue Ambassador beneath the corrugated tin carport and kills the headlights. Meera waits on the front step wrapped in a shawl, watching her brother stride up with dust on his shoes. Neither hears the low hum of an unfamiliar scooter pausing briefly at the darkened crossroads down the lane.\nMEERA: \"You stayed out past ten again. Did you speak directly to Dev Malhotra?\"\nARJUN: \"I did. He offered me tea and warned me to stay out of old deeds.\"\nMEERA: \"Please be careful, Arjun. Dev owns half the contractors in this district.\"\nARJUN: \"Do not worry. Tomorrow I am checking every deed file in that office.\""
+  },
+  {
+    "scene_id": "E04_S01",
+    "episode": 4,
+    "scene_number": 1,
+    "location": "Rohan's stationery shop, back room",
+    "time_of_day": "Morning",
+    "characters": [
+      "Arjun",
+      "Rohan"
+    ],
+    "text": "Stacks of ruled registers, twine bundles, and dusty carbon-copy boxes line the cramped back room of Rohan's shop. Rohan brews two glasses of strong ginger tea on a kerosene burner while Arjun spreads hand-drawn maps of the Rao farmland across the scarred wooden counter. Sunlight slips through a high barred vent overhead.\nROHAN: \"I pulled old market receipts from my father's trunk. Three traders saw Dev's surveyor here in March.\"\nARJUN: \"That was two months before the deed date Dev keeps quoting. Brilliant work, Rohan.\"\nROHAN: \"This is the first solid trail we have found. Do you think Vikram will finally listen?\"\nARJUN: \"Only if we hand him dates and witnesses he cannot brush aside.\""
+  },
+  {
+    "scene_id": "E04_S02",
+    "episode": 4,
+    "scene_number": 2,
+    "location": "Rohan's stationery shop, front counter",
+    "time_of_day": "Morning",
+    "characters": [
+      "Arjun",
+      "Rohan"
+    ],
+    "text": "Schoolchildren drop coins on the glass counter for sharpened pencils before hurrying out into the bright street. Arjun flips through a yellowed town directory resting beside the inkstand, pausing over an old faded postcard pinned behind the shelf of ledgers. He smiles at his friend, leaning his elbows comfortably against the counter edge.\nARJUN: \"Ever regret staying here after high school instead of moving to the city like I did?\"\nROHAN: \"Not for a single day. I have never left Nandipuram—not even for a weekend trip.\"\nARJUN: \"Never once? Not even to visit your cousins or attend college outside?\"\nROHAN: \"Never stepped past the railway bridge. This town is the only world I have ever known.\""
+  },
+  {
+    "scene_id": "E04_S03",
+    "episode": 4,
+    "scene_number": 3,
+    "location": "Nandipuram tea stall, bus stand",
+    "time_of_day": "Midday",
+    "characters": [
+      "Arjun",
+      "Rohan"
+    ],
+    "text": "Wooden benches creak under truck drivers eating spicy poha beside the bustling bus stand. Arjun and Rohan sip from tiny clay cups while keeping a quiet eye on two men in crisp white shirts whispering near the depot ticket counter. A loudspeaker crackles out departure times for the district highway bus.\nROHAN: \"Keep your voice low. The taller man near the bench works for Dev Malhotra's transport depot.\"\nARJUN: \"He has been glancing over at us since we turned off the main street.\"\nROHAN: \"He probably knows your face already. Dev keeps eyes everywhere near the bus stand.\"\nARJUN: \"Let us pay and split up down the bazaar lane. Meet me at my house after dusk.\""
+  },
+  {
+    "scene_id": "E04_S04",
+    "episode": 4,
+    "scene_number": 4,
+    "location": "Rao family house, garden",
+    "time_of_day": "Afternoon",
+    "characters": [
+      "Meera",
+      "Kamala"
+    ],
+    "text": "Cool shade falls beneath the guava trees as Meera sweeps fallen blossoms from the narrow brick pathway. Kamala sits nearby peeling warm boiled potatoes purely by practiced touch, humming an old temple tune softly. Meera slows her broom, glancing toward the empty front gate before stepping closer to her grandmother.\nMEERA: \"Grandmother, if Dad left something dangerous behind... should we burn it or turn it in?\"\nKAMALA: \"Your father never hid things out of fear, Meera. He hid them for the right moment.\"\nMEERA: \"Arjun is digging straight into Dev's path. I am terrified they will hurt him.\"\nKAMALA: \"Then stop carrying the weight alone, child. Tell your brother when your heart steadies.\""
+  },
+  {
+    "scene_id": "E04_S05",
+    "episode": 4,
+    "scene_number": 5,
+    "location": "Rao family house, living room",
+    "time_of_day": "Evening",
+    "characters": [
+      "Arjun",
+      "Rohan"
+    ],
+    "text": "The evening breeze rattles the wooden shutters while Arjun paces between the sofa and the tall bookshelf. Rohan sits near the table checking his penciled timeline of Dev's survey trips and depot payments. A half-empty carafe of water sweats on the coaster between them as dusk turns the windowpanes indigo.\nARJUN: \"None of the revenue dates match up. Tomorrow I am going straight back to Inspector Vikram.\"\nROHAN: \"He will just ask for hard signatures again, Arjun. What else can we prove tonight?\"\nARJUN: \"We still need to trace whoever leaked the deed—and compare it carefully against Dad's letter.\"\nROHAN: \"Hold on—we will track down the surveyor first thing before dawn.\""
+  },
+  {
+    "scene_id": "E04_S06",
+    "episode": 4,
+    "scene_number": 6,
+    "location": "Nandipuram back lane, near Rao house",
+    "time_of_day": "Night",
+    "characters": [
+      "Dev",
+      "Vikram"
+    ],
+    "text": "A dark sedan idles with headlights switched off beneath an overhanging peepal tree fifty yards from the Rao gate. Dev steps briefly onto the gravel shoulder in a pressed dark jacket, handing a folded white envelope through the lowered rear window to a man whose brass shoulder stars gleam faintly in the streetlight.\nDEV: \"The journalist is poking around the bus stand and asking questions about old March surveys.\"\nVIKRAM: \"Leave the files to me, Dev. Tomorrow the revenue clerk can claim dampness ruined the shelf.\"\nDEV: \"Make sure he loses interest quickly. I do not want the district magistrate reading newspapers.\"\nVIKRAM: \"I will slow him down without leaving a single crease on my uniform.\""
+  },
+  {
+    "scene_id": "E05_S01",
+    "episode": 5,
+    "scene_number": 1,
+    "location": "Nandipuram revenue office, record room",
+    "time_of_day": "Morning",
+    "characters": [
+      "Arjun"
+    ],
+    "text": "Towering iron racks filled with cloth-tied bundles smell strongly of mothballs and damp concrete. The nervous junior clerk stands beside an empty wooden shelf marked 'Year 1998–2024 Western Block' while Arjun stares at the bare dust outline where a thick green register clearly used to sit.\nARJUN: \"Right here—this shelf held the western plot deed ledger. Where did the green binder go?\"\nCLERK: \"It was transferred for digitizing last week, sir. No receipt was left on my desk.\"\nARJUN: \"Convenient timing. Every other village ledger on this row is still sitting in the dust.\"\nCLERK: \"Please leave, Mr. Rao. I have three children and I cannot afford trouble.\""
+  },
+  {
+    "scene_id": "E05_S02",
+    "episode": 5,
+    "scene_number": 2,
+    "location": "Market lane outside revenue office",
+    "time_of_day": "Midday",
+    "characters": [
+      "Arjun"
+    ],
+    "text": "Crowded scooters honk around Arjun as he walks quickly back toward the blue Ambassador parked near the banyan circle. On the dusty windshield wiper sits a plain unaddressed white slip folded neatly in half. Arjun looks sharply up and down the busy lane, spotting no one watching directly, before unfolding the paper.\nARJUN: (reading aloud) \"Journalists catch bad trains home when they dig under dead men's dirt.\"\nHis jaw tightens as he slips the threatening note cleanly inside his shirt pocket for safekeeping.\nARJUN: \"Someone didn't just hide the register. They are watching every turn I make.\"\nHe unlocks the car door, checks the back seat carefully, and drives briskly away."
+  },
+  {
+    "scene_id": "E05_S03",
+    "episode": 5,
+    "scene_number": 3,
+    "location": "Highway dhaba outside Nandipuram",
+    "time_of_day": "Afternoon",
+    "characters": [
+      "Vikram",
+      "Dev"
+    ],
+    "text": "Inside a quiet curtained booth at a roadside dhaba miles outside town, Inspector Vikram and Dev Malhotra share a brass tray of masala tea and hot samosas. Far from strangers, they laugh easily like companions who have leaned on each other for over a decade, Dev clapping Vikram affectionately on the forearm.\nDEV: \"Remember ten years ago when we sat at this exact booth after the quarry bid went through?\"\nVIKRAM: \"How could I forget, old friend? You bought me my first silver pen that very evening.\"\nDEV: \"We have always watched each other's backs, Vikram. Now tell me how the Rao boy is taking the empty shelf.\"\nVIKRAM: \"Rattled, though stubborn. Just like his father when he tried fighting us five years ago.\""
+  },
+  {
+    "scene_id": "E05_S04",
+    "episode": 5,
+    "scene_number": 4,
+    "location": "Rao family house, courtyard",
+    "time_of_day": "Late Afternoon",
+    "characters": [
+      "Arjun",
+      "Meera",
+      "Suresh"
+    ],
+    "text": "Suresh splashes water gently across the potted marigolds as Arjun slams his notebook onto the stone table. He slides the folded warning note across to Meera, who pales instantly as she reads the jagged blue handwriting. Evening pigeons flap loudly across the tiled roof overhead.\nMEERA: \"They left this right on the car? Arjun, you have to stop going to the office alone.\"\nARJUN: \"The entire green deed register disappeared too. This proves Dev is terrified of what exists.\"\nSURESH: \"Master Raghav locked every honest receipt away before he grew weak, sir. Never threw a scrap.\"\nARJUN: \"Wait—did Dad ever mention hiding any extra paperwork with someone in town?\""
+  },
+  {
+    "scene_id": "E05_S05",
+    "episode": 5,
+    "scene_number": 5,
+    "location": "Rao family house, living room",
+    "time_of_day": "Evening",
+    "characters": [
+      "Arjun",
+      "Rohan"
+    ],
+    "text": "Under the buzzing yellow bulb, Arjun pins the warning note beside his photographs of the iron boundary stakes. Rohan rubs his tired forehead while scanning a crumpled photocopy of an old tax receipt. Rain clouds gather silently outside the tall wooden window.\nROHAN: \"Even if the register vanished, three local traders still remember seeing Dev's surveyor in March.\"\nARJUN: \"Memory is fragile in court, Rohan. Dev's lawyers will eat verbal statements alive.\"\nROHAN: \"Then what is left? Without a written document or signature from your father, we hit a wall.\"\nARJUN: \"There has to be a document somewhere. I just have no clue what form it took.\""
+  },
+  {
+    "scene_id": "E05_S06",
+    "episode": 5,
+    "scene_number": 6,
+    "location": "Rao family house, study",
+    "time_of_day": "Night",
+    "characters": [
+      "Arjun",
+      "Meera"
+    ],
+    "text": "By flashlight beam, Arjun pulls open every creaking desk drawer in his father's study while Meera watches anxiously from the doorway. Empty envelopes, faded electricity bills, and broken nibs tumble across the blotter. Meera touches the small iron key hidden beneath her collar, swallowing hard as guilt tightens across her chest.\nARJUN: \"Nothing. Not one original copy. I honestly have no idea where Dad kept his real proof.\"\nMEERA: \"Arjun... if someone had proof and stayed quiet because they were scared, would you hate them?\"\nARJUN: \"Only if they kept hiding it after people started threatening us. Why do you ask?\"\nMEERA: \"Nothing tonight. Meet me in the kitchen after dawn. We need to talk.\""
+  },
+  {
+    "scene_id": "E06_S01",
+    "episode": 6,
+    "scene_number": 1,
+    "location": "Rao family house, Meera's bedroom",
+    "time_of_day": "Early Morning",
+    "characters": [
+      "Meera"
+    ],
+    "text": "Pale grey dawn slides past the cotton curtains as Meera sits motionless on the edge of her wooden bed. She unclasps the thin silver chain from around her neck, looking down at the small iron key resting in her palm. Downstairs, the distant clatter of Suresh lighting the kitchen stove echoes through the quiet house. Taking a steadying breath, she unlocks the bottom drawer and draws out the cream envelope.\nMEERA: (whispering) \"I should have given this to him the night he stepped off the train.\"\nHer fingers trace the broken red wax seal and Raghav's firm slanted handwriting across the pages.\nMEERA: (softly) \"No more locking doors. It is time Arjun sees the truth.\""
+  },
+  {
+    "scene_id": "E06_S02",
+    "episode": 6,
+    "scene_number": 2,
+    "location": "Rao family house, kitchen",
+    "time_of_day": "Morning",
+    "characters": [
+      "Arjun",
+      "Meera"
+    ],
+    "text": "Morning light streams across the scrubbed red-oxide floor while Arjun pours black coffee into two steel tumblers. Meera enters slowly without her school bag, holding the thick cream envelope tightly against her chest. The somber determination in her face stops Arjun mid-pour, and he sets the kettle gently onto the stove.\nARJUN: \"You didn't go to school today. Meera, what is that in your hand?\"\nMEERA: \"Please sit down, Arjun. Before you get angry, remember I was only trying to keep you alive.\"\nARJUN: \"Angry? Meera, you are shaking. Tell me plainly what you found.\"\nMEERA: \"The night Dad was buried, I found a loose board inside the study.\""
+  },
+  {
+    "scene_id": "E06_S03",
+    "episode": 6,
+    "scene_number": 3,
+    "location": "Rao family house, kitchen",
+    "time_of_day": "Morning",
+    "characters": [
+      "Arjun",
+      "Meera"
+    ],
+    "text": "Meera lays the folded cream envelope onto the wooden table between them and pushes it slowly toward Arjun. For the very first time, Arjun stares in stunned silence at the red wax seal and his father's unmistakable handwriting. He unfolds the two ink-stained pages carefully, his eyes racing across every numbered date and forged transfer claim.\nARJUN: \"Wait... Dad actually wrote a letter naming Dev before he died? And you kept it locked upstairs?\"\nMEERA: \"I locked it inside my drawer with the only key. I was terrified Dev would come after you.\"\nARJUN: \"Look at this line—the original thumbprint witness is our old servant Suresh!\"\nMEERA: \"I am sorry I waited so long, Arjun. Now you finally know about Dad's letter.\""
+  },
+  {
+    "scene_id": "E06_S04",
+    "episode": 6,
+    "scene_number": 4,
+    "location": "Rao family house, living room",
+    "time_of_day": "Late Morning",
+    "characters": [
+      "Arjun",
+      "Meera",
+      "Kamala"
+    ],
+    "text": "Sunlight warms the woven rug where Kamala listens calmly while Arjun summarizes the contents of Raghav's letter in a hushed, urgent voice. Meera sits beside her grandmother holding her hand firmly as relief washes over her face. The original envelope now rests inside an inner pocket of Arjun's canvas jacket.\nKAMALA: \"Good. Truth kept locked inside wood rots the house faster than termites.\"\nARJUN: \"We need two photocopies immediately—one tucked safely outside town, one for a trusted magistrate.\"\nMEERA: \"What about Inspector Vikram? Should we give him a copy too?\"\nARJUN: \"No. Wait until we verify Suresh's statement. We cannot gamble on anyone inside town.\""
+  },
+  {
+    "scene_id": "E06_S05",
+    "episode": 6,
+    "scene_number": 5,
+    "location": "Rohan's stationery shop, back room",
+    "time_of_day": "Afternoon",
+    "characters": [
+      "Arjun",
+      "Rohan"
+    ],
+    "text": "The old photocopying machine hums rhythmically as Arjun pulls two warm duplicate pages from the tray. Rohan stares wide-eyed at Raghav's detailed confession describing how Dev altered the deed while Raghav lay sick. Outside, afternoon traffic rolls slowly along the dusty market square.\nROHAN: \"A signed letter from your father naming the exact forged page and witness! This ends Dev.\"\nARJUN: \"Lock one copy inside your metal cashbox. Take no chances—nobody knows you have this.\"\nROHAN: \"Where are you keeping the original tonight?\"\nARJUN: \"Back at home inside the locked study cabinet until we drive to the district court tomorrow.\""
+  },
+  {
+    "scene_id": "E06_S06",
+    "episode": 6,
+    "scene_number": 6,
+    "location": "Dev Malhotra's office, market square",
+    "time_of_day": "Evening",
+    "characters": [
+      "Dev",
+      "Vikram"
+    ],
+    "text": "Evening traffic fades below as Dev paces furiously across his carpet, glaring at a torn scrap of receipt one of his spies grabbed outside the copy shop. Vikram stands near the frosted glass door, his face tight as he watches Dev slam the brass paperweight down onto the teak desk.\nDEV: \"The clerk saw Arjun Rao feeding handwritten pages through Rohan's copier an hour ago!\"\nVIKRAM: \"So old Raghav did leave something behind after all. Probably a written confession.\"\nDEV: \"It cannot reach the district magistrate by morning. Get inside the Rao study tonight.\"\nVIKRAM: \"My patrol jeep cannot park outside their gate. Use one of your own depot men.\""
+  },
+  {
+    "scene_id": "E07_S01",
+    "episode": 7,
+    "scene_number": 1,
+    "location": "Rao family house, study",
+    "time_of_day": "Night",
+    "characters": [
+      "Arjun",
+      "Meera",
+      "Suresh"
+    ],
+    "text": "Glass crunches underfoot beneath the pried-open study window as cool night air billows the torn curtain. Arjun rushes in holding a heavy iron torch; desk drawers lie overturned, ledgers scattered wildly across the floor. Meera clasps a trembling hand to her mouth while Suresh inspects the broken brass latch trembling slightly.\nARJUN: \"They forced the outer grill with a crowbar. Look—the cabinet door has been smashed clean open.\"\nMEERA: \"Did they take Dad's letter? Tell me it is not gone!\"\nARJUN: \"Thank goodness I slipped the original back into my jacket before dinner. They got nothing.\"\nSURESH: \"I heard a scooter peel past the mango grove five minutes ago, heading straight toward Dev's depot.\""
+  },
+  {
+    "scene_id": "E07_S02",
+    "episode": 7,
+    "scene_number": 2,
+    "location": "Rao family house, veranda",
+    "time_of_day": "Morning",
+    "characters": [
+      "Arjun",
+      "Meera"
+    ],
+    "text": "Crisp morning light washes over the veranda steps as Arjun waits for the district bus clerk's phone call. He pushes back his rolled shirt sleeve, nervously glancing down at his father's silver watch with the cracked glass and engraved initials 'R.R.' strapped tightly around his left wrist. Meera notices the gleaming metal as she hands him tea.\nMEERA: \"We should report the break-in right away, even if Vikram drags his feet.\"\nARJUN: \"Look at the time on Dad's silver watch—eight thirty already. The magistrate office opens at ten.\"\nMEERA: \"Checking that silver watch keeps you calm, doesn't it? Just keep the letter hidden inside your coat.\"\nARJUN: \"Always. Let me call Rohan so he brings the duplicate copy safely.\""
+  },
+  {
+    "scene_id": "E07_S03",
+    "episode": 7,
+    "scene_number": 3,
+    "location": "Nandipuram police station, front desk",
+    "time_of_day": "Late Morning",
+    "characters": [
+      "Arjun",
+      "Vikram"
+    ],
+    "text": "Inspector Vikram taps a heavy rubber stamp lazily onto a blank complaint sheet while Arjun leans over the desk. The broken brass latch from the Rao study window sits inside a clear plastic pouch between them. Two constables linger near the doorway watching quietly.\nARJUN: \"My sister's study was broken into at two in the morning. I want Dev Malhotra questioned immediately.\"\nVIKRAM: \"Easy, reporter. Half the thieves in this district use crowbars. That proves nothing about Malhotra.\"\nARJUN: \"Our servant heard a scooter flee straight toward his transport depot.\"\nVIKRAM: \"Fine. I will drive past his bungalow this afternoon and check where he was last night.\""
+  },
+  {
+    "scene_id": "E07_S04",
+    "episode": 7,
+    "scene_number": 4,
+    "location": "Rohan's stationery shop, front counter",
+    "time_of_day": "Afternoon",
+    "characters": [
+      "Arjun",
+      "Rohan"
+    ],
+    "text": "Rohan dusts off the wooden filing cabinet while Arjun carefully sketches out the timeline of the midnight break-in on a sheet of brown packing paper. Afternoon sunlight tilts lazily through the shop awning, throwing striped shadows across stacks of school notebooks and ink cartons.\nARJUN: \"Wait—did Dev really send someone straight into our study after learning about the copies?\"\nROHAN: \"Definitely. That crowbar trick reminds me of a hostel theft back during my college days in Pune.\"\nARJUN: \"Huh, I always pictured you calm in an emergency. Did you catch the guy back then?\"\nROHAN: \"Never did—my roommates in Pune laughed about that lock for an entire semester.\""
+  },
+  {
+    "scene_id": "E07_S05",
+    "episode": 7,
+    "scene_number": 5,
+    "location": "Dev Malhotra's office, market square",
+    "time_of_day": "Late Afternoon",
+    "characters": [
+      "Arjun",
+      "Dev",
+      "Vikram"
+    ],
+    "text": "Inside Dev's office, Vikram perches quietly in a corner chair while Arjun confronts Dev with the time of the break-in. Dev clasps his hands smoothly behind his leather chair, delivering his rehearsed alibi with a cool, unblinking smile. He clearly knows Arjun suspects him and deliberately invents a trip out of town to cover his tracks.\nARJUN: \"Where were you at two in the morning, Mr. Malhotra? Someone broke into our study.\"\nDEV: \"I was completely out of town in Bangalore since yesterday evening. Caught the late hotel dinner there.\"\nARJUN: \"That is a lie. My tea-stall neighbor saw your white jeep parked outside your own gate at midnight.\"\nDEV: (eyes narrowing) \"Your neighbor needs better glasses, reporter. I stand by my word.\""
+  },
+  {
+    "scene_id": "E07_S06",
+    "episode": 7,
+    "scene_number": 6,
+    "location": "Rao family house, driveway",
+    "time_of_day": "Night",
+    "characters": [
+      "Arjun",
+      "Rohan"
+    ],
+    "text": "Shadows stretch darkly around the tin carport as Arjun checks the lock on the blue Ambassador's trunk. Rohan glances uneasily down the silent unlit lane, clutching a wooden baton behind his folded newspaper. In the distance, dogs begin barking frantically near the outer edge of Nandipuram.\nROHAN: \"Dev lied right to your face in front of Vikram. He is getting desperate now.\"\nARJUN: \"Tomorrow morning I drive the blue Ambassador straight to the district magistrate with the letter.\"\nROHAN: \"Keep the gate bolted tonight. Something feels far too quiet along this road.\"\nARJUN: \"Go home and get some sleep, Rohan. I will lock up tight.\""
+  },
+  {
+    "scene_id": "E08_S01",
+    "episode": 8,
+    "scene_number": 1,
+    "location": "Rao family house, living room",
+    "time_of_day": "Morning",
+    "characters": [
+      "Kamala",
+      "Meera"
+    ],
+    "text": "Soft golden light pours through the front window onto the cane armchair where Kamala sits straight-backed. Resting across her lap lies the crisp folded morning edition of the Nandipuram Herald. She raises the broadsheet closer to her face, squinting carefully over the black printed columns and turning slowly to page three as Meera walks in carrying a plate of toasted bread.\nKAMALA: \"Meera, read the bottom line of this editorial with me—they misspelled your father's name right here.\"\nMEERA: \"You are already on page three? Wait till I pour the tea first.\"\nKAMALA: \"The small print mentions a land auction scheduled for Friday. I spotted it straight away.\"\nMEERA: \"Good eye, Grandmother. Arjun needs to see that headline before he leaves.\""
+  },
+  {
+    "scene_id": "E08_S02",
+    "episode": 8,
+    "scene_number": 2,
+    "location": "Rao family house, courtyard",
+    "time_of_day": "Midday",
+    "characters": [
+      "Arjun",
+      "Suresh"
+    ],
+    "text": "Dry afternoon heat settles across the courtyard as Arjun cleans the blue Ambassador's windshield with a damp rag. Suresh emerges from the kitchen verandah nervously twisting a cotton towel in his wrinkled hands. He glances twice toward the closed front gate before speaking in a low trembling voice.\nSURESH: \"Arjun sir... I must tell you what I hid for five months. Dev threatened my daughter's school job.\"\nARJUN: \"You were the witness on that transfer paper, weren't you, Suresh?\"\nSURESH: \"Yes. Master Raghav never pressed his thumb to that deed. Dev stamped a blank page while Master slept.\"\nARJUN: \"You are brave to speak now. Tomorrow you will tell that exact truth before the magistrate.\""
+  },
+  {
+    "scene_id": "E08_S03",
+    "episode": 8,
+    "scene_number": 3,
+    "location": "Nandipuram back lane",
+    "time_of_day": "Dusk",
+    "characters": [
+      "Dev"
+    ],
+    "text": "Behind a cracked brick warehouse near the transport depot, Dev stands beside an idling black motorcycle with its license plate smeared in wet mud. He hands a yellow plastic jerrycan of kerosene and a cheap matchbox to a hooded depot worker, keeping his voice clipped and flat in the gathering gloom.\nDEV: \"Wait until the streetlamp goes out after eleven. Soak the blue Ambassador inside their carport.\"\nDEV: \"No one gets hurt inside the house. Just turn that car into twisted scrap before dawn.\"\nDEV: \"Without wheels, they miss the morning filing at the district court—and maybe finally take the hint.\"\nThe worker nods once, kicks the motorcycle alive, and melts into the dark lane."
+  },
+  {
+    "scene_id": "E08_S04",
+    "episode": 8,
+    "scene_number": 4,
+    "location": "Rao family house, bedroom",
+    "time_of_day": "Night",
+    "characters": [
+      "Arjun",
+      "Meera"
+    ],
+    "text": "Inside the dim upstairs bedroom, Arjun seals Raghav's original letter and Suresh's handwritten statement inside a heavy brown waterproof pouch. Meera checks the clock on the wall while faint sirens wail somewhere far beyond the railway tracks. Both sense tonight will decide the fate of their family home.\nMEERA: \"Leave the pouch under the loose brick near the kitchen hearth until sunrise.\"\nARJUN: \"Agreed. We leave at six sharp so we reach the magistrate before Dev wakes up.\"\nMEERA: \"Do you smell smoke coming from the road?\"\nARJUN: \"Wait—that smell is sharp, like kerosene. Stay back from the window!\""
+  },
+  {
+    "scene_id": "E08_S05",
+    "episode": 8,
+    "scene_number": 5,
+    "location": "Rao family house, driveway",
+    "time_of_day": "Night",
+    "characters": [
+      "Arjun",
+      "Meera",
+      "Rohan",
+      "Suresh"
+    ],
+    "text": "Roaring orange flames engulf the tin carport, licking high above the mango branches as black smoke chokes the sky. Arjun sprints down the steps shouting for buckets while Suresh and Rohan haul water from the courtyard tank. Too late: the petrol tank bursts with a deafening boom, shattering every windowpane of the blue Ambassador. By the time neighbors douse the embers, the blue Ambassador is completely destroyed—reduced to a blackened, melted skeleton of twisted steel and ash.\nROHAN: \"Back off! The frame is glowing red—there is nothing left of that car to save.\"\nARJUN: \"My father's blue Ambassador... totally destroyed. Reduced to charred metal.\"\nMEERA: \"Thank heavens nobody was standing beside it when it blew!\"\nSURESH: \"The tires, the seats, the engine—every single inch burned completely to ash.\""
+  },
+  {
+    "scene_id": "E08_S06",
+    "episode": 8,
+    "scene_number": 6,
+    "location": "Rao family house, courtyard",
+    "time_of_day": "Late Night",
+    "characters": [
+      "Arjun",
+      "Meera",
+      "Rohan",
+      "Vikram"
+    ],
+    "text": "Blue-and-red beacon light pulses weakly against the smoky courtyard wall as Inspector Vikram finally arrives well past midnight. He kicks casually at a scorched bumper piece fallen from the gutted carcass of the blue Ambassador while Arjun holds out a half-melted kerosene cap found beside the front gate.\nARJUN: \"Look at this plastic cap—it smells fresh. Someone intentionally torched the car right inside our yard.\"\nVIKRAM: \"Old cars spark easily in hot weather, Arjun. Could easily be a rusty wiring short.\"\nROHAN: \"Wiring shorts do not toss kerosene caps ten feet away beside the street gate!\"\nVIKRAM: \"Keep your voice down, both of you. I will write a preliminary note in the morning.\""
+  },
+  {
+    "scene_id": "E09_S01",
+    "episode": 9,
+    "scene_number": 1,
+    "location": "Main highway leaving Nandipuram",
+    "time_of_day": "Morning",
+    "characters": [
+      "Arjun",
+      "Suresh"
+    ],
+    "text": "Morning sunshine glints sharply across the freshly washed hood of the family's blue Ambassador car as Arjun steers smoothly down the highway toward the district magistrate's courthouse. Suresh sits rigidly in the clean blue passenger seat, clutching his folded statement against his chest. The engine hums smoothly as palm trees blur rapidly past both intact glass windows.\nARJUN: \"Almost there, Suresh. This old blue Ambassador runs smoother than ever on open tarmac.\"\nSURESH: \"Thank you for driving me yourself, sir. My hands would shake too much on a crowded bus.\"\nARJUN: \"Roll your window halfway if you need fresh air. We reach the courthouse steps in ten minutes.\"\nSURESH: \"I am finally ready to look Dev Malhotra in the eye and tell the truth.\""
+  },
+  {
+    "scene_id": "E09_S02",
+    "episode": 9,
+    "scene_number": 2,
+    "location": "District magistrate courthouse, waiting hall",
+    "time_of_day": "Morning",
+    "characters": [
+      "Arjun",
+      "Meera"
+    ],
+    "text": "Marble benches line the echoing waiting hall outside Courtroom Three while typists clatter loudly behind wooden partitions. Meera adjusts her shawl nervously, holding the thick manila envelope containing the duplicate letter and photocopied receipts beside Arjun while a court clerk calls names from the docket sheet.\nARJUN: \"Suresh is inside with the magistrate right now. Everything hangs on his sworn statement.\"\nMEERA: \"It feels like forever, Arjun. Dad died two years ago, and we are only clearing his name today.\"\nARJUN: \"We will not leave this courthouse until the magistrate issues a formal arrest warrant.\"\nMEERA: \"Two years without him has been painful enough. Let this end cleanly now.\""
+  },
+  {
+    "scene_id": "E09_S03",
+    "episode": 9,
+    "scene_number": 3,
+    "location": "District magistrate courthouse, courtroom",
+    "time_of_day": "Midday",
+    "characters": [
+      "Suresh",
+      "Arjun"
+    ],
+    "text": "Tall rotating fans whisper overhead as Suresh stands squarely inside the polished wooden witness box. A stenographer taps rapidly while the magistrate reads Raghav's original cream letter through thick spectacles. Arjun watches silently from the rear wooden bench, gripping the worn rail until his knuckles turn white.\nMAGISTRATE: \"Mr. Suresh, you swear before this court that Raghav Rao never placed his thumbprint on the deed?\"\nSURESH: \"Yes, Your Honor. Mr. Dev Malhotra forced me to watch while he stamped a blank page during Master's fever.\"\nMAGISTRATE: \"And the handwriting on this sealed letter belongs unmistakably to Raghav Rao?\"\nSURESH: \"I cleaned his study desk for twenty years. I would know that handwriting anywhere.\""
+  },
+  {
+    "scene_id": "E09_S04",
+    "episode": 9,
+    "scene_number": 4,
+    "location": "Nandipuram police station, Vikram's office",
+    "time_of_day": "Evening",
+    "characters": [
+      "Vikram",
+      "Dev"
+    ],
+    "text": "A certified magistrate warrant slaps down sharply across Vikram's wooden desk, rattling his ceramic tea mug. Dev stands flushed and furious inside the dimly lit room, pointing a shaking finger at the khaki-clad inspector. Vikram stands rigidly behind the desk, his expression stony now that the district court is involved.\nDEV: \"You promised me this story would die quietly inside your filing cabinet, Vikram!\"\nVIKRAM: \"That was before a sworn witness testified before a magistrate and arson hit their yard.\"\nDEV: \"If I go down before a judge, do you honestly think I keep my mouth shut about you?\"\nVIKRAM: \"Threaten me again and I add obstruction right beside forgery. Step back—I am turning you in.\""
+  },
+  {
+    "scene_id": "E09_S05",
+    "episode": 9,
+    "scene_number": 5,
+    "location": "Rao family house, courtyard",
+    "time_of_day": "Night",
+    "characters": [
+      "Arjun",
+      "Dev",
+      "Vikram",
+      "Rohan"
+    ],
+    "text": "Cold moonlight spills across the stone courtyard two days after the fire that burned the carport. Dev storms inside the gate flanked by two stunned bodyguards, only to stop short as Inspector Vikram steps forward from the veranda shadows with three armed constables fanning behind him. Arjun stands calmly beside Rohan beneath the banyan-leaf arch.\nDEV: \"Two days after the fire and you dare drag me into this house like a common thief?\"\nARJUN: \"The fire didn't stop Suresh from testifying, Dev. The magistrate has Dad's letter.\"\nVIKRAM: \"It is over, Malhotra. My constables hold the arrest warrant right here in this envelope.\"\nROHAN: \"Even the people you paid are done covering for you now.\""
+  },
+  {
+    "scene_id": "E09_S06",
+    "episode": 9,
+    "scene_number": 6,
+    "location": "Rao family house, front gate",
+    "time_of_day": "Night",
+    "characters": [
+      "Arjun",
+      "Meera",
+      "Kamala",
+      "Suresh"
+    ],
+    "text": "Tail-lights of the police jeep vanish down the dusty lane carrying Dev Malhotra away in iron handcuffs. Meera releases a long trembling breath and leans her forehead briefly against Arjun's shoulder. Kamala stands quietly beside the doorway pillar, listening calmly to the receding rumble of the engine until total silence settles back over Nandipuram.\nKAMALA: \"Your father can finally rest easy tonight. The house breathes clean air again.\"\nSURESH: \"Forgive me for staying silent for months, madam. I failed your father out of fear.\"\nMEERA: \"No, Suresh. Your courage today saved everything he built.\"\nARJUN: \"Come inside, everyone. Tomorrow morning we reclaim what belongs to this family.\""
+  },
+  {
+    "scene_id": "E10_S01",
+    "episode": 10,
+    "scene_number": 1,
+    "location": "Nandipuram police station, lockup corridor",
+    "time_of_day": "Morning",
+    "characters": [
+      "Vikram",
+      "Dev"
+    ],
+    "text": "Iron bars divide the cramped concrete cell from the narrow hallway where Vikram signs the formal remand ledger. Dev sits slumped on a wooden plank in a wrinkled linen shirt, stripped of his gold watch and calm arrogance. Outside the small barred vent, birds chirp brightly across the morning bazaar.\nDEV: \"Call my lawyer from the capital. I will be out on bail before the afternoon train.\"\nVIKRAM: \"Not this time. The forgery deed, arson cap, and witness statement are already in the magistrate's vault.\"\nDEV: \"You threw away years of silence for a journalist and an old servant.\"\nVIKRAM: \"I am only saving my own badge before the whole district reads tomorrow's headline.\""
+  },
+  {
+    "scene_id": "E10_S02",
+    "episode": 10,
+    "scene_number": 2,
+    "location": "Banyan-grove farmland, Nandipuram outskirts",
+    "time_of_day": "Late Morning",
+    "characters": [
+      "Arjun",
+      "Meera",
+      "Rohan"
+    ],
+    "text": "Bright sun washes over the green farmland as Arjun bends down and wrenches a bright red iron survey stake clean out of the soft soil. Meera drops two more uprooted stakes beside the original weathered boundary stone by the canal. Rohan laughs lightly, wiping dusty sweat across his forehead with his sleeve.\nARJUN: \"The magistrate ordered a fresh revenue survey first thing Monday morning. Every acre returns to us.\"\nMEERA: \"Wait until Grandmother smells the jasmine bushes growing back along this ridge.\"\nROHAN: \"Think you will stick around Nandipuram now, or catch the next express back to the city?\"\nARJUN: \"My editor already offered me a remote column. I think Nandipuram still has stories worth telling.\""
+  },
+  {
+    "scene_id": "E10_S03",
+    "episode": 10,
+    "scene_number": 3,
+    "location": "Nandipuram newspaper office, front desk",
+    "time_of_day": "Afternoon",
+    "characters": [
+      "Arjun",
+      "Rohan"
+    ],
+    "text": "Fresh stacks of the evening edition smell sharply of wet ink as the printer drops a bundle onto the counter. Bold black lettering spans the top fold: 'LOCAL BUSINESSMAN ARRESTED IN FORGED LAND DEED PLOT.' Rohan grabs the top sheet proudly while Arjun checks the small credit line beneath the headline.\nROHAN: \"Front page across the entire district! Even the tea-stall owner is buying five copies.\"\nARJUN: \"I made sure to print Suresh's full name and Meera's role cleanly—no more whispers.\"\nROHAN: \"Wait until your old boss sees how cleanly you wrapped a hometown murder—sorry, forgery—mystery.\"\nARJUN: \"Let us grab samosas on the way home. My grandmother deserves to hear every line read aloud.\""
+  },
+  {
+    "scene_id": "E10_S04",
+    "episode": 10,
+    "scene_number": 4,
+    "location": "Rao family house, living room",
+    "time_of_day": "Evening",
+    "characters": [
+      "Arjun",
+      "Meera",
+      "Kamala"
+    ],
+    "text": "Warm lamplight glows softly across the framed portrait of Raghav hanging above the rosewood shelf. Arjun sits gently beside Kamala's cane chair, reading his printed newspaper column aloud while Meera pours cardamom tea into brass cups for the three of them. Kamala smiles serenely with her eyes closed.\nARJUN: \"And the magistrate commended the late Raghav Rao for protecting his family's record against intimidation.\"\nKAMALA: \"He wrote those words straight from his heart. Even without seeing the page, I can picture his neat script.\"\nMEERA: \"I finally put the iron drawer key away in the kitchen tin. No more locked secrets in this house.\"\nARJUN: \"No more locked doors, Meera. We face the future openly from here.\""
+  },
+  {
+    "scene_id": "E10_S05",
+    "episode": 10,
+    "scene_number": 5,
+    "location": "Rao family house, study [FLASHBACK]",
+    "time_of_day": "Night",
+    "characters": [
+      "Raghav"
+    ],
+    "text": "[FLASHBACK — THREE WEEKS BEFORE RAGHAV'S DEATH]\nA younger, frail but determined Raghav sits alive at his rosewood desk beneath a warm kerosene lamp, coughing softly into a folded cotton handkerchief. Dipping his brass fountain pen carefully into blue ink, he finishes writing the final line of a two-page letter exposing Dev Malhotra's forged thumbprint. He melts a stick of red wax slowly across the envelope flap, presses his ring firmly into the seal, and addresses the front simply to Meera.\nRAGHAV: (whispering aloud) \"If my heart gives out before Monday, forgive me, Meera. Only you stay careful.\"\nKneeling heavily beside the bookshelf, he lifts the loose floorboard, tucks the sealed letter inside his old tin tobacco box, and gently lowers the wood back flush.\nRAGHAV: \"Protect your brother. Let the truth out when the time is right.\"\n[END FLASHBACK]"
+  },
+  {
+    "scene_id": "E10_S06",
+    "episode": 10,
+    "scene_number": 6,
+    "location": "Rao family house, courtyard",
+    "time_of_day": "Night",
+    "characters": [
+      "Arjun",
+      "Meera",
+      "Kamala",
+      "Rohan",
+      "Suresh"
+    ],
+    "text": "Soft paper lanterns glow along the courtyard wall as quiet laughter drifts across the jasmine scent. Suresh sets down a fresh tray of sweets while Rohan shares old childhood stories that make Kamala laugh aloud. Arjun rests his arms on the veranda railing, gazing peacefully up at the starlit Nandipuram sky. Meera steps beside him and slips her hand calmly around his arm.\nMEERA: \"Do you think Dad would be proud of how we finished it?\"\nARJUN: \"I know he would. His last letter did exactly what he hoped it would.\"\nROHAN: \"To honest neighbors and open roads ahead!\"\nKAMALA: \"Goodnight, children. May this house stay quiet and honest for a hundred more years.\""
+  }
+]

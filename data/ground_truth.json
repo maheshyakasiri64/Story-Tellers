@@ -1,0 +1,88 @@
+{
+  "series": "The Last Letter",
+  "setting": "Nandipuram",
+  "total_scenes": 60,
+  "planted_contradictions": [
+    {
+      "id": "C1",
+      "type": "character_knowledge",
+      "scenes_involved": [
+        "E04_S05",
+        "E06_S03"
+      ],
+      "description": "In E04_S05 Arjun mentions 'Dad's letter' before Meera confesses and tells him about it in E06_S03."
+    },
+    {
+      "id": "C2",
+      "type": "object",
+      "scenes_involved": [
+        "E01_S06",
+        "E07_S02"
+      ],
+      "description": "Raghav's silver watch is buried in his coffin in E01_S06, but Arjun wears it on his wrist in E07_S02."
+    },
+    {
+      "id": "C3",
+      "type": "object",
+      "scenes_involved": [
+        "E08_S05",
+        "E09_S01"
+      ],
+      "description": "The family's blue Ambassador car is burned and completely destroyed in E08_S05, but Arjun drives it smoothly in E09_S01."
+    },
+    {
+      "id": "C4",
+      "type": "dialogue",
+      "scenes_involved": [
+        "E04_S02",
+        "E07_S04"
+      ],
+      "description": "Rohan says he has never left Nandipuram in E04_S02, but mentions his college days and roommates in Pune in E07_S04."
+    },
+    {
+      "id": "C5",
+      "type": "dialogue",
+      "scenes_involved": [
+        "E02_S04",
+        "E05_S03"
+      ],
+      "description": "Inspector Vikram claims he has never met Dev Malhotra in E02_S04, but E05_S03 shows them meeting as decade-long old friends."
+    },
+    {
+      "id": "C6",
+      "type": "other",
+      "scenes_involved": [
+        "E03_S03",
+        "E08_S01"
+      ],
+      "description": "Kamala is explicitly stated to be completely blind in E03_S03, but reads the morning newspaper headlines and small print in E08_S01."
+    },
+    {
+      "id": "C7",
+      "type": "timeline",
+      "scenes_involved": [
+        "E01_S01",
+        "E09_S02"
+      ],
+      "description": "Meera says Raghav died 'last Monday' in E01_S01, but says he died 'two years ago' in E09_S02."
+    }
+  ],
+  "false_positive_traps": [
+    {
+      "id": "T1",
+      "label": "Trap A",
+      "scenes_involved": [
+        "E07_S05"
+      ],
+      "description": "Dev deliberately lies about being out of town in Bangalore during the break-in (character lie, not a script error)."
+    },
+    {
+      "id": "T2",
+      "label": "Trap B",
+      "scenes_involved": [
+        "E10_S05"
+      ],
+      "description": "A clearly labeled flashback shows Raghav alive three weeks before his death, writing and hiding the letter (not a script error)."
+    }
+  ]
+}

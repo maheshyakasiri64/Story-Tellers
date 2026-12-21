@@ -1,0 +1,19 @@
+[
+  "tests/test_core.py::test_character_and_scene_map_helpers",
+  "tests/test_core.py::test_filter_hallucinated_scene_ids_drops_fully_hallucinated_finding",
+  "tests/test_core.py::test_filter_hallucinated_scene_ids_removes_invalid_only",
+  "tests/test_core.py::test_load_scenes_returns_60_scenes",
+  "tests/test_core.py::test_parse_and_validate_report_bad_json_raises",
+  "tests/test_core.py::test_parse_and_validate_report_valid",
+  "tests/test_core.py::test_parse_bulk_single_paragraph_auto_chunks_at_sentences",
+  "tests/test_core.py::test_parse_plain_script_to_scenes_splits_and_extracts_characters",
+  "tests/test_core.py::test_pydantic_rejects_confidence_out_of_range",
+  "tests/test_core.py::test_pydantic_rejects_empty_scenes",
+  "tests/test_core.py::test_pydantic_rejects_invalid_type",
+  "tests/test_core.py::test_scenes_to_documents_metadata",
+  "tests/test_core.py::test_strip_code_fences_markdown_json_block",
+  "tests/test_core.py::test_strip_code_fences_plain_json",
+  "tests/test_core.py::test_strip_code_fences_prose_around_braces",
+  "tests/test_core.py::test_validate_scenes_list_accepts_valid_custom_script",
+  "tests/test_core.py::test_validate_scenes_list_rejects_missing_fields"
+]
